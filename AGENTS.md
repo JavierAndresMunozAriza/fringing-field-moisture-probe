@@ -34,6 +34,29 @@ Preliminary model (Eq. 4): `C ≈ (ε0·εr·L/π)·ln(4w/g)`. Treat it as an ap
 7. **Hardware safety.** Flag anything that could damage parts or hurt someone (battery polarity/charging of Li-Po, ESP32 3.3 V logic levels, FDC1004 supply range). Check the datasheet before giving pin or voltage values.
 8. **Firmware (when it exists)**: target ESP32; keep the measurement, calibration, and display logic separated so each can be tested without hardware. Calibration data lives in a file or constants block, never scattered in code.
 
+## Code review rules (checked by `gga run` on staged `*.c`, `*.h`, `*.cpp`, `*.hpp`, `*.ino`, `*.py`)
+
+Test files (`*test*`) are exempt from the logging and magic-number rules.
+
+REJECT if:
+- Hardcoded secrets or credentials (Wi-Fi SSID/password, tokens)
+- Code duplication (violates DRY) or commented-out code blocks left in place
+- Magic numbers for pins, timing, thresholds, or calibration coefficients → use a named constant (`#define`, `enum`, `const`)
+- Return values ignored where a call can fail (I2C/SPI transfers, `esp_err_t` APIs, allocation)
+- Capacitance-to-permittivity or permittivity-to-moisture math calls hardware or SDK APIs; it must be pure functions testable on a host
+- Sensor, display, or battery access goes around its driver layer instead of through it
+- Calibration constants are scattered across files instead of living in one place
+- A physical value in a name or log has no unit (use `_pf`, `_mm`, `_mv`, `_pct`)
+- A moisture percentage is produced without a calibration source
+- Floating-point values are compared with `==`
+- Firmware logs through raw `printf` instead of a leveled log layer (INFO, DEBUG, WARNING, ERROR)
+- Blocking calls, dynamic allocation, or logging inside an ISR; ISR-shared variables not `volatile` or protected
+- Busy-wait loops without justification where a timer or sleep would do
+
+PREFER:
+- `static` for file-local functions and variables
+- Fixed-width types (`uint32_t`, `int16_t`) for hardware and timing values
+
 ## Language
 
 - **Academic deliverables** (papers, reports, slides): Spanish, IEEE-style, as in Delivery 1.
