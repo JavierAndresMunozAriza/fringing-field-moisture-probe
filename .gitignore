@@ -1,0 +1,24 @@
+# Windows download metadata
+*:Zone.Identifier
+*Zone.Identifier
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Firmware build output
+.pio/
+build/
+managed_components/
+sdkconfig.old
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local tool state
+.atl/
+.claude/settings.local.json

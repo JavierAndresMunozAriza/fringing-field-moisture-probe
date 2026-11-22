@@ -1,0 +1,53 @@
+# AGENTS.md — Fringing-Field Capacitive Probe
+
+Project rules for any AI agent working in this repository. Project-specific only; global user rules still apply.
+
+## Project
+
+Course project (Electromagnetic Fields, Universidad Nacional de Colombia). Design of a portable, non-destructive **fringing-field capacitive sensor** to estimate moisture in **coffee beans and wood boards**.
+
+- Source of truth: `Entrega_1_Campos.pdf` (Delivery 1, 2026-10-15). Read it before proposing changes to design or scope.
+- Current state: documentation only. No code, CAD files, or schematics exist in the repo yet.
+
+## Baseline design (from Delivery 1)
+
+| Item | Value |
+| --- | --- |
+| Electrodes | 2 coplanar copper strips, L = 100 mm, w = 10 mm, gap g = 5 mm |
+| Substrate | Acrylic base; thin varnish layer over the electrodes |
+| Signal conditioning | RC oscillator **or** FDC1004 (undecided) |
+| MCU | ESP32 |
+| Display | LCD (shows relative permittivity and moisture %) |
+| Power | 9 V battery **or** 3.7 V Li-Po (undecided, depends on the conditioning circuit) |
+| Enclosure | 3D-printed case |
+
+Preliminary model (Eq. 4): `C ≈ (ε0·εr·L/π)·ln(4w/g)`. Treat it as an approximation for thin coplanar electrodes, not a validated result.
+
+## Rules
+
+1. **Do not silently decide open choices.** RC oscillator vs FDC1004 and 9 V vs Li-Po are open. Present tradeoffs and let the user decide; never hardcode one as final.
+2. **Keep the baseline dimensions** (L, w, g) unless the user asks to change them. If a change is made, state which equations, figures, and tables it invalidates.
+3. **Moisture is not measured directly.** The chain is capacitance → permittivity → moisture via **calibration against samples of known moisture**. Never output a moisture value or formula without stating its calibration basis. Do not invent calibration coefficients or reference permittivity values; cite a source or mark them as assumptions.
+4. **Units and symbols are mandatory.** Always include SI units (F, V/m, mm, etc.) and keep the symbols from the paper (`C, Q, V, E, ε0, εr, L, w, g`).
+5. **Verify physics and numbers before stating them.** Recompute equations and capacitance estimates; show the intermediate steps. State the model's validity limits (thin electrodes, homogeneous sample, sample thickness vs. field penetration depth).
+6. **Mark assumptions and unknowns** explicitly (e.g. `ASSUMPTION:`). Do not add requirements the user did not ask for.
+7. **Hardware safety.** Flag anything that could damage parts or hurt someone (battery polarity/charging of Li-Po, ESP32 3.3 V logic levels, FDC1004 supply range). Check the datasheet before giving pin or voltage values.
+8. **Firmware (when it exists)**: target ESP32; keep the measurement, calibration, and display logic separated so each can be tested without hardware. Calibration data lives in a file or constants block, never scattered in code.
+
+## Language
+
+- **Academic deliverables** (papers, reports, slides): Spanish, IEEE-style, as in Delivery 1.
+- **Code, identifiers, comments, commit messages, and these rules**: English.
+- Direct replies follow the user's language.
+
+## Deliverables and timeline
+
+4-week plan: (1) literature and target permittivity/moisture values, (2) field model, calculations, and electronics design, (3) build probe and assemble, (4) measurements, calibration, and error analysis. Keep new artifacts aligned with the week they belong to.
+
+## Repository conventions
+
+- Git repo on branch `main`. Conventional commits; commit only when the user asks.
+- Keep source documents (PDF) untouched; never edit or overwrite `Entrega_1_Campos.pdf`.
+- `*:Zone.Identifier` files (Windows download metadata) are gitignored; do not read or delete them without being asked.
+- Folder layout: `docs/` (reports, research notes), `cad/` (3D models), `hardware/` (schematics, BOM), `firmware/` (ESP32 code), `data/` (measurements). Ask before adding other top-level folders.
+- Measurement data (`data/`) is raw and append-only: never overwrite, always record sample type, date, and conditions.
