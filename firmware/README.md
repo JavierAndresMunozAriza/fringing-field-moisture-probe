@@ -64,6 +64,38 @@ west build -p always -b native_sim/native/64 firmware/tests/core
 
 To keep two builds side by side (for example OLED and LCD), add `-d <folder>` to `west build` and `west flash -d <folder>`.
 
+## Oscillator simulation build (bench test, no real probe)
+
+Implemented and built, but not yet run with the jumpers on hardware. Build with `-DOSC_SIM=ON` (it can be combined with `-DDISPLAY_BACKEND=...`):
+
+```
+west build -p always -b esp32s3_devkitc/esp32s3/procpu firmware -S espressif-flash-16M -- -DOSC_SIM=ON
+```
+
+Wiring (3.3 V only): jumpers GPIO6 -> GPIO4 (probe) and GPIO7 -> GPIO5 (reference); see `hardware/cableado_prueba.md`. The simulated steps emulate 22, 44, 66 and 88 pF through a SYNTHETIC model (slope 92.3 ns/pF, offset 923 ns). The output is never a calibration source.
+
+Serial format:
+
+```
+CSV_HEADER,time_ms,probe_count,ref_count,gate_ns,probe_period_ns,ref_period_ns,probe_freq_hz
+CSV,<time_ms>,<probe_count>,<ref_count>,<gate_ns>,<probe_period_ns>,<ref_period_ns>,<probe_freq_hz>
+SIM,model,slope_ns_per_pf=<v>,offset_ns=<v>,SYNTHETIC
+SIM,step=<i>,c_equiv_pf=<v>,probe_hz=<v>,ref_hz=<v>
+```
+
+Capture to a file (`--log-file` checked with `tio --help`):
+
+```
+tio -b 115200 --log-file capture.txt /dev/ttyACM0
+```
+
+Calibration tool:
+
+```
+python3 docs/calculos/calibration_fit.py --sim capture.txt
+python3 docs/calculos/calibration_fit.py --points 22:cap22.txt 44:cap44.txt 66:cap66.txt 88:cap88.txt
+```
+
 ## On a new machine
 
 The four steps above need Zephyr installed first. Follow the official Getting Started guide (https://docs.zephyrproject.org/latest/develop/getting_started/index.html) and make sure of:

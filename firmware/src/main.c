@@ -11,8 +11,12 @@
 
 #include "calibration.h"
 #include "core.h"
+#include "csv_line.h"
 #include "hal.h"
 #include "ui_screen.h"
+#ifdef CONFIG_OSC_SIM
+#include "sim_profile.h"
+#endif
 
 LOG_MODULE_REGISTER(app, LOG_LEVEL_INF);
 
@@ -74,6 +78,70 @@ static void show_screen(const ui_report_t *report)
 	}
 }
 
+/* One raw measurement as a CSV line for the calibration tool (see docs/calculos). */
+static void log_csv(const hal_osc_sample_t *sample, float probe_ns, float ref_ns)
+{
+	char line[CSV_LINE_SIZE];
+	const csv_row_t row = {
+		.time_ms = k_uptime_get_32(),
+		.probe_count = sample->probe_count,
+		.ref_count = sample->ref_count,
+		.gate_ns = sample->gate_ns,
+		.probe_period_ns = probe_ns,
+		.ref_period_ns = ref_ns,
+		.probe_freq_hz = NS_PER_SECOND / probe_ns,
+	};
+
+	if (csv_format_row(&row, line, sizeof(line)) == 0) {
+		LOG_INF("%s", line);
+	}
+}
+
+static void log_csv_header(void)
+{
+	char line[CSV_LINE_SIZE];
+
+	if (csv_header(line, sizeof(line)) == 0) {
+		LOG_INF("%s", line);
+	}
+}
+
+#ifdef CONFIG_OSC_SIM
+typedef struct {
+	uint8_t step;
+	int64_t next_change_ms;
+} sim_state_t;
+
+/* Move to the next stimulus step when its time is up; the averages restart with it. */
+static int sim_advance(sim_state_t *sim, app_state_t *state, int64_t now_ms)
+{
+	sim_step_t step;
+	int rc;
+
+	if (now_ms < sim->next_change_ms) {
+		return 0;
+	}
+	rc = sim_step_get(sim->step, &step);
+	if (rc == 0) {
+		rc = hal_sim_osc_set(step.probe_hz, step.ref_hz);
+	}
+	if (rc != 0) {
+		LOG_ERR("simulation step %u failed (%d)", sim->step, rc);
+		sim->next_change_ms = now_ms + SIM_STEP_DURATION_MS;
+		return rc;
+	}
+	if (core_avg_init(&state->probe_period_ns, CAL_AVG_WINDOW) != CORE_OK ||
+	    core_avg_init(&state->ref_period_ns, CAL_AVG_WINDOW) != CORE_OK) {
+		return -EINVAL;
+	}
+	LOG_INF("SIM,step=%u,c_equiv_pf=%.3f,probe_hz=%u,ref_hz=%u", sim->step,
+		(double)step.c_equiv_pf, step.probe_hz, step.ref_hz);
+	sim->step = (uint8_t)((sim->step + 1U) % SIM_STEP_COUNT);
+	sim->next_change_ms = now_ms + SIM_STEP_DURATION_MS;
+	return 0;
+}
+#endif /* CONFIG_OSC_SIM */
+
 static void process(app_state_t *state, const hal_osc_sample_t *sample)
 {
 	ui_report_t report = {0};
@@ -89,6 +157,7 @@ static void process(app_state_t *state, const hal_osc_sample_t *sample)
 		show_screen(&report);
 		return;
 	}
+	log_csv(sample, probe_ns, ref_ns);
 	core_avg_push(&state->probe_period_ns, probe_ns);
 	core_avg_push(&state->ref_period_ns, ref_ns);
 	probe_ns = core_avg_mean(&state->probe_period_ns);
@@ -141,7 +210,21 @@ int main(void)
 		return -EINVAL;
 	}
 
+	log_csv_header();
+#ifdef CONFIG_OSC_SIM
+	sim_state_t sim = {0};
+
+	LOG_INF("SIM,model,slope_ns_per_pf=%.3f,offset_ns=%.3f,SYNTHETIC",
+		(double)SIM_SLOPE_NS_PER_PF, (double)SIM_OFFSET_NS);
+#endif
+
 	while (true) {
+#ifdef CONFIG_OSC_SIM
+		rc = sim_advance(&sim, &state, k_uptime_get());
+		if (rc != 0) {
+			LOG_WRN("oscillator simulation not running (%d)", rc);
+		}
+#endif
 		rc = hal_osc_measure(CAL_GATE_US, &sample);
 		if (rc == 0) {
 			process(&state, &sample);

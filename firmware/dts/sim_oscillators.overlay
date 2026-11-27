@@ -1,0 +1,36 @@
+/*
+ * Bench-test oscillator simulation (-DOSC_SIM=ON): two LEDC PWM outputs that a
+ * pair of jumpers feeds to the PCNT inputs of boards/esp32s3_devkitc_procpu.overlay.
+ *   LEDC channel 0 (timer 0) on GPIO6 -> jumper to GPIO4 (probe oscillator)
+ *   LEDC channel 1 (timer 1) on GPIO7 -> jumper to GPIO5 (reference oscillator)
+ * Separate timers so the two frequencies are independent. GPIO6 is also the
+ * optional DS18B20 pin in hardware/pinout.md: the two uses are not combined.
+ */
+
+&pinctrl {
+	ledc0_sim: ledc0_sim {
+		group1 {
+			pinmux = <LEDC_CH0_GPIO6>,
+				 <LEDC_CH1_GPIO7>;
+			output-enable;
+		};
+	};
+};
+
+&ledc0 {
+	pinctrl-0 = <&ledc0_sim>;
+	pinctrl-names = "default";
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	channel0@0 {
+		reg = <0x0>;
+		timer = <0>;
+	};
+
+	channel1@1 {
+		reg = <0x1>;
+		timer = <1>;
+	};
+};

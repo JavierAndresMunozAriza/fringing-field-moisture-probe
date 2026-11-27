@@ -50,6 +50,13 @@ int hal_display_show(const char *const *lines, uint8_t line_count);
 /* Backlight on the LCD; on the OLED, panel on/off (blanking). */
 int hal_display_backlight_set(bool on);
 
+/*
+ * Bench test only (CONFIG_OSC_SIM, hal_sim_osc.c): drive the oscillator inputs
+ * with PWM square waves of the given frequencies in Hz through jumpers
+ * GPIO6 -> GPIO4 (probe) and GPIO7 -> GPIO5 (reference). SYNTHETIC signals.
+ */
+int hal_sim_osc_set(uint32_t probe_hz, uint32_t ref_hz);
+
 /* Battery voltage in mV. Returns -ENOTSUP until the ADC1 channel is wired. */
 int hal_battery_read_mv(int32_t *millivolts);
 

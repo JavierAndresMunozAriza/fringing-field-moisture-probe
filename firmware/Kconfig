@@ -1,0 +1,11 @@
+mainmenu "Fringing-field probe"
+
+config OSC_SIM
+	bool "Simulate the oscillators with LEDC PWM (bench test with jumpers)"
+	select PWM
+	help
+	  Drive the two oscillator inputs from the ESP32-S3's own LEDC PWM, with
+	  jumpers GPIO6 -> GPIO4 (probe) and GPIO7 -> GPIO5 (reference). The data
+	  is SYNTHETIC and never a calibration source. Enabled with -DOSC_SIM=ON.
+
+source "Kconfig.zephyr"
