@@ -7,7 +7,7 @@ Project rules for any AI agent working in this repository. Project-specific only
 Course project (Electromagnetic Fields, Universidad Nacional de Colombia). Design of a portable, non-destructive **fringing-field capacitive sensor** to estimate moisture in **coffee beans and wood boards**.
 
 - Source of truth: `Entrega_1_Campos.pdf` (Delivery 1, 2026-10-15). Read it before proposing changes to design or scope.
-- Current state: documentation only. No code, CAD files, or schematics exist in the repo yet.
+- Current state: documentation, Python models (`docs/calculos/`), hardware notes (`hardware/`), and a firmware skeleton in Zephyr (`firmware/`: pure core with host tests, hardware layer, uncalibrated). No CAD files or schematics exist yet.
 
 ## Baseline design (from Delivery 1)
 
@@ -21,7 +21,7 @@ Course project (Electromagnetic Fields, Universidad Nacional de Colombia). Desig
 | Power | 9 V battery **or** 3.7 V Li-Po (undecided, depends on the conditioning circuit) |
 | Enclosure | 3D-printed case |
 
-Preliminary model (Eq. 4): `C ≈ (ε0·εr·L/π)·ln(4w/g)`. Treat it as an approximation for thin coplanar electrodes, not a validated result.
+Preliminary model (Eq. 4): `C ≈ (ε0·εr·L/π)·ln(4w/g)`. Treat it as an approximation for thin coplanar electrodes, not a validated result: for the baseline geometry it gives 0.586 pF per unit εr, while the coplanar-strips conformal formula gives 0.841 pF (ratio 1.44, see `docs/calculos/`; formula still to confirm in the literature).
 
 ## Rules
 
@@ -32,7 +32,7 @@ Preliminary model (Eq. 4): `C ≈ (ε0·εr·L/π)·ln(4w/g)`. Treat it as an ap
 5. **Verify physics and numbers before stating them.** Recompute equations and capacitance estimates; show the intermediate steps. State the model's validity limits (thin electrodes, homogeneous sample, sample thickness vs. field penetration depth).
 6. **Mark assumptions and unknowns** explicitly (e.g. `ASSUMPTION:`). Do not add requirements the user did not ask for.
 7. **Hardware safety.** Flag anything that could damage parts or hurt someone (battery polarity/charging of Li-Po, ESP32 3.3 V logic levels, FDC1004 supply range). Check the datasheet before giving pin or voltage values.
-8. **Firmware (when it exists)**: target ESP32; keep the measurement, calibration, and display logic separated so each can be tested without hardware. Calibration data lives in a file or constants block, never scattered in code.
+8. **Firmware** (Zephyr on ESP32-S3-DevKitC-1 N16R8): keep the measurement, calibration, and display logic separated so each can be tested without hardware. Calibration data lives in a file or constants block, never scattered in code.
 
 ## Code review rules (checked by `gga run` on staged `*.c`, `*.h`, `*.cpp`, `*.hpp`, `*.ino`, `*.py`)
 
@@ -59,7 +59,7 @@ PREFER:
 
 ## Language
 
-- **Academic deliverables** (papers, reports, slides): Spanish, IEEE-style, as in Delivery 1.
+- **Academic deliverables** (papers, reports, slides, research notes in `docs/investigacion/`): Spanish, IEEE-style for papers, as in Delivery 1.
 - **Code, identifiers, comments, commit messages, and these rules**: English.
 - Direct replies follow the user's language.
 
@@ -72,5 +72,7 @@ PREFER:
 - Git repo on branch `main`. Conventional commits; commit only when the user asks.
 - Keep source documents (PDF) untouched; never edit or overwrite `Entrega_1_Campos.pdf`.
 - `*:Zone.Identifier` files (Windows download metadata) are gitignored; do not read or delete them without being asked.
-- Folder layout: `docs/` (reports, research notes), `cad/` (3D models), `hardware/` (schematics, BOM), `firmware/` (ESP32 code), `data/` (measurements). Ask before adding other top-level folders.
+- Folder layout: `docs/` (`investigacion/` research notes, `calculos/` Python models and tests), `cad/` (3D models), `hardware/` (schematics, BOM), `firmware/` (ESP32 code), `data/` (measurements), `odd/tasks/` (feature task logbooks). Ask before adding other top-level folders.
+- Python models run with `python3 -I -m unittest discover -s docs/calculos`.
+- Firmware core host tests and board builds: see `firmware/README.md` (Zephyr, `native_sim/native/64` for the core tests).
 - Measurement data (`data/`) is raw and append-only: never overwrite, always record sample type, date, and conditions.
