@@ -1,0 +1,36 @@
+/*
+ * 0.96" SSD1306 OLED (128x64, I2C module with pins GND, VIN, SCL, SDA) on the
+ * board's default i2c0 (SDA GPIO1, SCL GPIO2). Power it from 3V3. The module's
+ * back silkscreen "IIC ADRESS SELECT 0x78 / 0x7A" gives 8-bit addresses; in 7 bits
+ * that is 0x3C or 0x3D.
+ *
+ * ASSUMPTION: 0x3C (the usual factory setting, 0x78 selected). If tools/lcd_check
+ * finds 0x3D, change `reg` and the unit address. Display parameters are those of
+ * Zephyr's ssd1306_128x64 shield.
+ */
+
+&i2c0 {
+	status = "okay";
+	/* The SSD1306 supports 400 kHz; a full frame is about 1 KiB. */
+	clock-frequency = <I2C_BITRATE_FAST>;
+
+	oled_panel: ssd1306@3c {
+		compatible = "solomon,ssd1306";
+		reg = <0x3c>;
+		width = <128>;
+		height = <64>;
+		segment-offset = <0>;
+		page-offset = <0>;
+		display-offset = <0>;
+		multiplex-ratio = <63>;
+		segment-remap;
+		com-invdir;
+		prechargep = <0x22>;
+	};
+};
+
+/ {
+	chosen {
+		zephyr,display = &oled_panel;
+	};
+};

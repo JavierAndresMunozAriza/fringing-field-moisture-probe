@@ -1,0 +1,59 @@
+/*
+ * Pin plan: see hardware/pinout.md.
+ *   PCNT unit 0 channel A, GPIO4: probe oscillator output (74HC14, 3.3 V)
+ *   PCNT unit 1 channel A, GPIO5: reference oscillator output (C0G capacitor)
+ */
+
+/ {
+	aliases {
+		pcnt0 = &pcnt;
+	};
+};
+
+&pinctrl {
+	pcnt_default: pcnt_default {
+		group1 {
+			pinmux = <PCNT0_CH0SIG_GPIO4>,
+				 <PCNT1_CH0SIG_GPIO5>;
+			bias-pull-down;
+		};
+	};
+};
+
+&pcnt {
+	pinctrl-0 = <&pcnt_default>;
+	pinctrl-names = "default";
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	/* unit 0: probe oscillator, counts rising edges only */
+	unit0@0 {
+		reg = <0>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		channelA@0 {
+			reg = <0>;
+			sig-pos-mode = <1>;
+			sig-neg-mode = <0>;
+			ctrl-h-mode = <0>;
+			ctrl-l-mode = <0>;
+		};
+	};
+
+	/* unit 1: reference oscillator, counts rising edges only */
+	unit1@1 {
+		reg = <1>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		channelA@0 {
+			reg = <0>;
+			sig-pos-mode = <1>;
+			sig-neg-mode = <0>;
+			ctrl-h-mode = <0>;
+			ctrl-l-mode = <0>;
+		};
+	};
+};

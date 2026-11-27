@@ -1,0 +1,58 @@
+/*
+ * 2004A character LCD (20 columns x 4 rows, HD44780) behind a PCF8574T I2C
+ * backpack, on the board's default i2c0 (SDA GPIO1, SCL GPIO2, 100 kHz, set in
+ * the board devicetree). Power the backpack from 3V3, never 5 V: its pull-ups
+ * go to VCC and the ESP32-S3 pins are not 5 V tolerant. See hardware/pinout.md.
+ *
+ * Backpack wiring (PCF8574 port -> HD44780), as in Zephyr's
+ * samples/drivers/auxdisplay/boards/esp_wrover_kit.overlay:
+ *   P0 RS, P1 RW, P2 E, P3 backlight, P4..P7 D4..D7 (4-bit mode).
+ *
+ * ASSUMPTION: address 0x27, the PCF8574T address with A0-A2 left open. The
+ * PCF8574AT variant reads 0x3F; if tools/lcd_check finds 0x3F only `reg` and
+ * the unit address change.
+ */
+
+&i2c0 {
+	status = "okay";
+
+	lcd_backpack: pcf8574@27 {
+		compatible = "nxp,pcf857x";
+		reg = <0x27>;
+		gpio-controller;
+		ngpios = <8>;
+		#gpio-cells = <2>;
+
+		/*
+		 * RW (P1) is held low for write-only access. It is not given to the
+		 * HD44780 driver as `read-write-gpios`: with that property the driver
+		 * polls the busy flag and sets the data pins as inputs with pull-down,
+		 * which the PCF857x driver rejects (-ENOTSUP), so no command is sent.
+		 * Without it the driver waits fixed delays instead.
+		 */
+		lcd_rw_low {
+			gpio-hog;
+			gpios = <1 GPIO_ACTIVE_HIGH>;
+			output-low;
+		};
+	};
+};
+
+/ {
+	auxdisplay_0: hd44780 {
+		compatible = "hit,hd44780";
+		columns = <20>;
+		rows = <4>;
+		mode = <4>;
+		/* Give the LCD controller time to finish its own power-on reset. */
+		boot-delay-ms = <100>;
+		register-select-gpios = <&lcd_backpack 0 GPIO_ACTIVE_HIGH>;
+		enable-gpios = <&lcd_backpack 2 GPIO_ACTIVE_HIGH>;
+		backlight-gpios = <&lcd_backpack 3 GPIO_ACTIVE_HIGH>;
+		data-bus-gpios = <0>, <0>, <0>, <0>,
+				 <&lcd_backpack 4 GPIO_ACTIVE_HIGH>,
+				 <&lcd_backpack 5 GPIO_ACTIVE_HIGH>,
+				 <&lcd_backpack 6 GPIO_ACTIVE_HIGH>,
+				 <&lcd_backpack 7 GPIO_ACTIVE_HIGH>;
+	};
+};
