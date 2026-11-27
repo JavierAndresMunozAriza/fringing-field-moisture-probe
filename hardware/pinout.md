@@ -15,6 +15,8 @@ Regla de oro: **ningún GPIO recibe más de 3.3 V.** El límite exacto de entrad
 | 1-Wire del DS18B20 (opcional) | 6 | J1 pin 6 | bidireccional | Resistencia de 4.7 kΩ a 3V3 |
 | Consola serie (puerto UART de la placa) | 43 / 44 | J3 pin 2 / 3 | TX / RX | Ya cableado al puente USB; no tocar |
 
+Prueba de banco con oscilador simulado (`-DOSC_SIM=ON`): GPIO6 y GPIO7 se usan **solo** como salidas de simulación, con puentes GPIO6 a GPIO4 (sonda) y GPIO7 a GPIO5 (referencia); ver `hardware/cableado_prueba.md`. GPIO6 es también el pin opcional del DS18B20, por lo que ambos usos no se combinan.
+
 Pantalla alternativa: OLED 0.96" SSD1306 (módulo con pines GND, VIN, SCL, SDA) en los mismos GPIO1/GPIO2, a 3V3, dirección **0x3C** (serigrafía 0x78; 0x3D si se cambia el puente). ASSUMPTION: no medida. Se elige al compilar con `-DDISPLAY_BACKEND=oled` y se declara en `firmware/dts/oled_ssd1306_i2c.overlay` (I2C a 400 kHz). Solo se conecta una pantalla a la vez en las pruebas.
 
 Pantalla LCD: dirección I2C del PCF8574T **0x27** (A0–A2 abiertos). ASSUMPTION: no se ha medido; `firmware/tools/lcd_check` la confirma con un escaneo del bus (un PCF8574AT responde en 0x3F y solo cambia `reg` en el overlay). Se alimenta con **3V3 y GND de la placa**.

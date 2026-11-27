@@ -31,3 +31,15 @@ Un plano de cobre bajo la base reduce el ruido de la mano, pero añade capacitan
 
 - La capacitancia fija (cable, entrada del 74HC14, sustrato, parásitas) con capacitores C0G conocidos: define el término constante de la calibración `T = pendiente·C + offset` (ver `docs/calculos/oscillator.py`, `two_point_calibration`).
 - La deriva con la temperatura del laboratorio y con la tensión de la batería, comparando el oscilador de la sonda con el de referencia.
+
+## Máscara de ataque (placa de baquelita FR-2)
+
+`cad/electrodos_baquelita.svg` es texto plano a escala 1:1 en mm: placa de 199 × 90 mm (la de 19.9 × 9 cm de `hardware/BOM.md`) con dos tiras de cobre de 100 × 10 mm separadas 5 mm, centradas. Se dibuja el cobre que se conserva (la máscara del ataque).
+
+Notas del ataque químico:
+
+- Cloruro férrico, 25 g, en recipiente plástico.
+- Guantes y gafas.
+- Enjuagar bien con agua al terminar.
+- Sellar ambas caras con barniz.
+- Medir la separación entre tiras con calibrador después del ataque: debe ser 5 mm; si no, registrarla y recalcular.
