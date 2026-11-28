@@ -19,6 +19,7 @@ Status: skeleton v0 (2026-11-23). The core is tested on the host; the board buil
 | `tests/ui/` | ztest host tests for the row formatter (both layouts). |
 | `tests/hal_shadow/` | ztest host tests for the row cache. |
 | `tools/lcd_check/` | Bring-up app for the display (LCD or OLED): I2C scan, ruler, solid fill, backlight toggle and a timed counter, all narrated on the serial log. Not part of the product. |
+| `tools/gpio_check/` | Diagnostic app without a multimeter: tells whether GPIO4 (probe) and GPIO5 (reference) are oscillating, stuck high, stuck low or floating, and (with two temporary wires from the 74HC14 pins 14 and 7 to GPIO6 and GPIO7) whether the chip has 3V3 and GND. Not part of the product. |
 | `spikes/pcnt_freq/` | Throwaway spike that proved the PCNT counts a known PWM frequency (GPIO5 -> GPIO6 jumper). Not part of the product. |
 
 ## Commands

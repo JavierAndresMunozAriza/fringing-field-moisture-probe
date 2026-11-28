@@ -153,7 +153,8 @@ static void process(app_state_t *state, const hal_osc_sample_t *sample)
 
 	if (core_period_ns_from_count(sample->probe_count, sample->gate_ns, &probe_ns) != CORE_OK ||
 	    core_period_ns_from_count(sample->ref_count, sample->gate_ns, &ref_ns) != CORE_OK) {
-		LOG_WRN("no edges counted: check the oscillators and the wiring");
+		LOG_WRN("no edges counted (probe %u, ref %u): check the oscillators and the wiring",
+			sample->probe_count, sample->ref_count);
 		show_screen(&report);
 		return;
 	}
