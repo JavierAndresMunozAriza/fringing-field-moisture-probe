@@ -39,7 +39,7 @@ La pantalla ya funcionó con este cableado (2026-11-26).
 3. Serie al arrancar: `CSV_HEADER,time_ms,probe_count,ref_count,gate_ns,probe_period_ns,ref_period_ns,probe_freq_hz` y `SIM,model,slope_ns_per_pf=<v>,offset_ns=<v>,SYNTHETIC`.
 4. Cada pocos segundos un paso: `SIM,step=<i>,c_equiv_pf=<v>,probe_hz=<v>,ref_hz=<v>`, seguido de líneas `CSV,<time_ms>,...`.
 5. Pasos esperados (modelo SYNTHETIC, pendiente 92.3 ns/pF, offset 923 ns): 22, 44, 66 y 88 pF, aprox. 338.6, 200.6, 142.6 y 110.5 kHz en `probe_freq_hz`.
-6. LCD: muestra el texto de medición del firmware. ASSUMPTION: el contenido exacto de las filas no se verificó; anotar lo que se vea.
+6. LCD: la fila 1 muestra la frecuencia cambiando con cada paso (unos 339, 201, 143 y 111 kHz) y las otras tres filas quedan en `NO CAL` (no hay calibración). Verificado el 2026-11-28 con la placa: el usuario confirmó que se ve así.
 
 Si aparece `no edges counted`: puente ausente o flojo (GPIO6 a GPIO4 o GPIO7 a GPIO5). Desconectar el USB, revisar y repetir.
 
