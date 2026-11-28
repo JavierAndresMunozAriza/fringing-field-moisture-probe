@@ -92,7 +92,8 @@ def parse_sim_capture(text):
     """Return ((slope_ns_per_pf, offset_ns), [(c_equiv_pf, [period_ns, ...]), ...])."""
     truth_slope_ns_per_pf = None
     truth_offset_ns = None
-    steps = []
+    steps_by_c_token = {}  # the firmware repeats its cycle: pool repeated steps by capacitance
+    current_periods_ns = None
     for raw_line in text.splitlines():
         line = strip_ansi(raw_line)
         model_match = SIM_MODEL_PATTERN.search(line)
@@ -101,13 +102,17 @@ def parse_sim_capture(text):
             truth_slope_ns_per_pf = _parse_finite(model_match.group(1), "model slope")
             truth_offset_ns = _parse_finite(model_match.group(2), "model offset")
         elif step_match:
-            steps.append((_parse_finite(step_match.group(1), "c_equiv_pf"), []))
+            c_token = step_match.group(1)
+            step = steps_by_c_token.setdefault(
+                c_token, (_parse_finite(c_token, "c_equiv_pf"), []))
+            current_periods_ns = step[1]
         else:
             period_ns = _probe_period_ns(line)
-            if period_ns is not None and steps:
-                steps[-1][1].append(period_ns)
+            if period_ns is not None and current_periods_ns is not None:
+                current_periods_ns.append(period_ns)
     if truth_slope_ns_per_pf is None or truth_offset_ns is None:
         raise ValueError("capture has no SIM,model line")
+    steps = list(steps_by_c_token.values())
     if not steps:
         raise ValueError("capture has no SIM,step markers")
     for c_pf, periods_ns in steps:

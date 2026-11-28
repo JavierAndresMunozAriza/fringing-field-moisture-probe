@@ -71,6 +71,12 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(len(steps[0][1]), 2)
         self.assertAlmostEqual(steps[1][1][0], period_ns(40.0), places=6)
 
+    def test_repeated_steps_of_the_cycle_are_pooled_by_capacitance(self):
+        _, steps = cf.parse_sim_capture(sim_text([20.0, 40.0, 20.0, 40.0]))
+        self.assertEqual([c_pf for c_pf, _ in steps], [20.0, 40.0])
+        self.assertEqual(len(steps[0][1]), 4)
+        self.assertEqual(len(steps[1][1]), 4)
+
     def test_sim_capture_without_model_is_refused(self):
         with self.assertRaises(ValueError):
             cf.parse_sim_capture("SIM,step=0,c_equiv_pf=1,probe_hz=1,ref_hz=2\n" + csv_line(5.0))
