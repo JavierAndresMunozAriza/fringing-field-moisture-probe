@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" font-family="DejaVu Sans, Arial, sans-serif">
+<desc>Diagrama de bloques de la sonda capacitiva: cabezal, cable de 4 hilos, cuerpo con ESP32-S3, LCD y alimentación, y cadena de la medida.</desc>
+<rect x="0" y="0" width="1200" height="860" fill="#ffffff"/>
+<text x="30" y="48" font-size="24" font-weight="bold" fill="#212121">Figura 1 — Diagrama de bloques del sistema</text>
+<text x="30" y="72" font-size="15" fill="#616161">Cabezal de medición — cable de 4 hilos — cuerpo electrónico, y la cadena de cálculo de la medida (todo a 3.3 V)</text>
+<text x="30" y="844" font-size="12" fill="#616161">Proyecto: sonda capacitiva de campo marginal · UNAL · Campos Electromagnéticos</text>
+<rect x="70" y="104" width="310" height="92" rx="4" fill="#fff8e1" stroke="#8d6e63" stroke-width="2"/>
+<ellipse cx="92" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="114" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="136" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="158" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="180" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="202" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="224" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="246" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="268" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="290" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="312" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="334" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="356" cy="150" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="92" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="114" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="136" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="158" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="180" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="202" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="224" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="246" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="268" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="290" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="312" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="334" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<ellipse cx="356" cy="172" rx="8" ry="5.5" fill="#795548" opacity="0.75"/>
+<text x="225" y="126" font-size="15" text-anchor="middle" font-weight="bold" fill="#5d4037">RECIPIENTE DE MUESTRA</text>
+<text x="398" y="128" font-size="13" fill="#5d4037">café en grano o tabla de</text>
+<text x="398" y="145" font-size="13" fill="#5d4037">madera, apoyada sobre los</text>
+<text x="398" y="162" font-size="13" fill="#5d4037">electrodos: el campo</text>
+<text x="398" y="179" font-size="13" fill="#5d4037">marginal entra en ella</text>
+<rect x="40" y="196" width="370" height="380" rx="8" fill="#fafafa" stroke="#212121" stroke-width="2"/>
+<text x="56" y="564" font-size="16" font-weight="bold" fill="#212121">CABEZAL DE MEDICIÓN</text>
+<rect x="70" y="196" width="310" height="70" rx="0" fill="#f2e6c9" stroke="#a1887f" stroke-width="1.5"/>
+<rect x="70" y="196" width="310" height="6" rx="0" fill="#80deea" stroke="none" stroke-width="1.5" opacity="0.7"/>
+<rect x="95" y="214" width="120" height="22" rx="0" fill="#b87333" stroke="#8d5524" stroke-width="1.5"/>
+<rect x="235" y="214" width="120" height="22" rx="0" fill="#b87333" stroke="#8d5524" stroke-width="1.5"/>
+<text x="155" y="230" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">E1</text>
+<text x="295" y="230" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">E2</text>
+<path d="M195 196 A30 27.0 0 0 1 255 196" stroke="#b87333" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M175 196 A50 45.0 0 0 1 275 196" stroke="#b87333" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M155 196 A70 63.0 0 0 1 295 196" stroke="#b87333" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<text x="225" y="256" font-size="13" text-anchor="middle" fill="#5d4037">cobre 100 × 10 mm, separación 5 mm</text>
+<line x1="155" y1="266" x2="155" y2="318" stroke="#b87333" stroke-width="3"/>
+<line x1="295" y1="266" x2="295" y2="318" stroke="#b87333" stroke-width="3"/>
+<text x="225" y="288" font-size="13" text-anchor="middle" fill="#b87333">cables cortos</text>
+<text x="225" y="304" font-size="13" text-anchor="middle" fill="#b87333">(pocos cm)</text>
+<rect x="70" y="318" width="310" height="222" rx="6" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="86" y="342" font-size="15" font-weight="bold" fill="#212121">Placa del oscilador (74HC14)</text>
+<text x="86" y="368" font-size="13" fill="#212121">• Oscilador de la sonda (compuerta 1):</text>
+<text x="86" y="387" font-size="13" fill="#212121">   su capacitor son E1–E2</text>
+<text x="86" y="406" font-size="13" fill="#212121">• Oscilador de referencia (compuerta 2),</text>
+<text x="86" y="425" font-size="13" fill="#212121">   capacitor fijo de 22 pF</text>
+<text x="86" y="444" font-size="13" fill="#212121">• Búferes (compuertas 3 y 4)</text>
+<text x="86" y="463" font-size="13" fill="#212121">• Desacople 100 nF + 10 µF</text>
+<text x="86" y="528" font-size="13" font-weight="bold" fill="#ef6c00">va AL LADO de los electrodos</text>
+<line x1="380" y1="400" x2="700" y2="400" stroke="#1565c0" stroke-width="3"/>
+<polygon points="698,400 689,395.5 689,404.5" fill="#1565c0"/>
+<text x="500" y="393" font-size="13" text-anchor="middle" font-weight="bold" fill="#1565c0">OUT_P · 0–3.3 V</text>
+<line x1="380" y1="438" x2="700" y2="438" stroke="#212121" stroke-width="3"/>
+<text x="500" y="431" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">GND · 0 V</text>
+<line x1="380" y1="476" x2="700" y2="476" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="698,476 689,471.5 689,480.5" fill="#2e7d32"/>
+<text x="500" y="469" font-size="13" text-anchor="middle" font-weight="bold" fill="#2e7d32">OUT_R · 0–3.3 V</text>
+<line x1="380" y1="514" x2="700" y2="514" stroke="#c62828" stroke-width="3"/>
+<polygon points="382,514 391,509.5 391,518.5" fill="#c62828"/>
+<text x="500" y="507" font-size="13" text-anchor="middle" font-weight="bold" fill="#c62828">3V3 · 3.3 V</text>
+<text x="500" y="346" font-size="13" text-anchor="middle" font-weight="bold" fill="#616161">Cable telefónico</text>
+<text x="500" y="363" font-size="13" text-anchor="middle" font-weight="bold" fill="#616161">de 4 hilos, 40–50 cm</text>
+<text x="500" y="540" font-size="12" text-anchor="middle" fill="#616161">J1: soldado a la placa;</text>
+<text x="500" y="555" font-size="12" text-anchor="middle" fill="#616161">Dupont hembra en la ESP32</text>
+<rect x="590" y="96" width="580" height="480" rx="8" fill="none" stroke="#212121" stroke-width="2"/>
+<text x="606" y="564" font-size="16" font-weight="bold" fill="#212121">CUERPO ELECTRÓNICO</text>
+<rect x="700" y="330" width="230" height="210" rx="6" fill="#e8eaf6" stroke="#212121" stroke-width="2"/>
+<text x="815" y="354" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">ESP32-S3-DevKitC-1</text>
+<text x="716" y="405" font-size="13" font-weight="bold" fill="#1565c0">GPIO4 ← OUT_P (contador)</text>
+<text x="716" y="443" font-size="13" font-weight="bold" fill="#2e7d32">GPIO5 ← OUT_R (contador)</text>
+<text x="716" y="481" font-size="13" font-weight="bold" fill="#212121">G (GND) · 3V3 (salida)</text>
+<text x="716" y="519" font-size="13" font-weight="bold" fill="#616161">I2C: SDA GPIO1 · SCL GPIO2</text>
+<text x="716" y="378" font-size="13" fill="#616161">cuenta pulsos durante 20 ms</text>
+<rect x="980" y="330" width="170" height="210" rx="6" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="1065" y="354" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">LCD 2004A</text>
+<text x="1065" y="372" font-size="13" text-anchor="middle" fill="#212121">+ adaptador PCF8574T</text>
+<text x="1065" y="389" font-size="13" text-anchor="middle" fill="#616161">I2C, dirección 0x27</text>
+<rect x="994" y="400" width="142" height="96" rx="3" fill="#33691e" stroke="#212121" stroke-width="1.5"/>
+<text x="1002" y="419" font-size="14" font-family="DejaVu Sans Mono, monospace" fill="#dcedc8">f 339.09 kHz</text>
+<text x="1002" y="441" font-size="14" font-family="DejaVu Sans Mono, monospace" fill="#dcedc8">NO CAL</text>
+<text x="1002" y="463" font-size="14" font-family="DejaVu Sans Mono, monospace" fill="#dcedc8">NO CAL</text>
+<text x="1002" y="485" font-size="14" font-family="DejaVu Sans Mono, monospace" fill="#dcedc8">NO CAL</text>
+<text x="1065" y="513" font-size="13" text-anchor="middle" fill="#616161">sin calibración: f y</text>
+<text x="1065" y="530" font-size="13" text-anchor="middle" fill="#616161">«NO CAL»</text>
+<line x1="930" y1="420" x2="980" y2="420" stroke="#616161" stroke-width="3"/>
+<text x="955" y="415" font-size="11" text-anchor="middle" font-weight="bold" fill="#616161">SDA</text>
+<line x1="930" y1="446" x2="980" y2="446" stroke="#616161" stroke-width="3"/>
+<text x="955" y="441" font-size="11" text-anchor="middle" font-weight="bold" fill="#616161">SCL</text>
+<line x1="930" y1="472" x2="980" y2="472" stroke="#c62828" stroke-width="3"/>
+<text x="955" y="467" font-size="11" text-anchor="middle" font-weight="bold" fill="#c62828">3V3</text>
+<line x1="930" y1="498" x2="980" y2="498" stroke="#212121" stroke-width="3"/>
+<text x="955" y="493" font-size="11" text-anchor="middle" font-weight="bold" fill="#212121">GND</text>
+<text x="955" y="554" font-size="13" text-anchor="middle" font-weight="bold" fill="#c62828">I2C a 3.3 V</text>
+<text x="955" y="569" font-size="13" text-anchor="middle" font-weight="bold" fill="#c62828">(nunca 5 V)</text>
+<rect x="700" y="118" width="230" height="92" rx="6" fill="#fffde7" stroke="#212121" stroke-width="2"/>
+<text x="815" y="146" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">Alimentación</text>
+<text x="815" y="168" font-size="13" text-anchor="middle" fill="#212121">power bank USB (recomendado)</text>
+<text x="815" y="188" font-size="13" text-anchor="middle" fill="#616161">o batería propia (ver la guía)</text>
+<line x1="815" y1="210" x2="815" y2="328" stroke="#616161" stroke-width="3"/>
+<polygon points="815,329 810.5,320 819.5,320" fill="#616161"/>
+<text x="826" y="248" font-size="13" fill="#616161">cable USB al conector</text>
+<text x="826" y="265" font-size="13" fill="#616161">de la placa; la placa</text>
+<text x="826" y="282" font-size="13" fill="#616161">entrega 3.3 V en 3V3</text>
+<text x="980" y="140" font-size="13" font-weight="bold" fill="#c62828">Ningún pin del</text>
+<text x="980" y="157" font-size="13" font-weight="bold" fill="#c62828">sistema recibe más</text>
+<text x="980" y="174" font-size="13" font-weight="bold" fill="#c62828">de 3.3 V.</text>
+<text x="30" y="622" font-size="16" font-weight="bold" fill="#212121">Cadena de la medida (en el firmware)</text>
+<rect x="30" y="640" width="200" height="66" rx="6" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="50" cy="662" r="12" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="50" y="667" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">1</text>
+<text x="70" y="667" font-size="14" font-weight="bold" fill="#212121">Conteo de pulsos</text>
+<text x="44" y="692" font-size="13" fill="#616161">GPIO4 y GPIO5, 20 ms</text>
+<line x1="234" y1="673" x2="259" y2="673" stroke="#616161" stroke-width="2.5"/>
+<polygon points="262,673 253,668.5 253,677.5" fill="#616161"/>
+<rect x="265" y="640" width="200" height="66" rx="6" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="285" cy="662" r="12" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="285" y="667" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">2</text>
+<text x="305" y="667" font-size="14" font-weight="bold" fill="#212121">Período T</text>
+<text x="279" y="692" font-size="13" fill="#616161">de cada oscilador</text>
+<line x1="469" y1="673" x2="494" y2="673" stroke="#616161" stroke-width="2.5"/>
+<polygon points="497,673 488,668.5 488,677.5" fill="#616161"/>
+<rect x="500" y="640" width="200" height="66" rx="6" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="520" cy="662" r="12" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="520" y="667" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text>
+<text x="540" y="667" font-size="14" font-weight="bold" fill="#212121">Capacitancia C (pF)</text>
+<text x="514" y="692" font-size="13" fill="#616161">calibración con 22 pF</text>
+<line x1="704" y1="673" x2="729" y2="673" stroke="#616161" stroke-width="2.5"/>
+<polygon points="732,673 723,668.5 723,677.5" fill="#616161"/>
+<rect x="735" y="640" width="200" height="66" rx="6" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="755" cy="662" r="12" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="755" y="667" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">4</text>
+<text x="775" y="667" font-size="14" font-weight="bold" fill="#212121">Permitividad εr</text>
+<text x="749" y="692" font-size="13" fill="#616161">≈ 0.84 pF por unidad de εr</text>
+<line x1="939" y1="673" x2="964" y2="673" stroke="#616161" stroke-width="2.5"/>
+<polygon points="967,673 958,668.5 958,677.5" fill="#616161"/>
+<rect x="970" y="640" width="200" height="66" rx="6" fill="#fff3e0" stroke="#ef6c00" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="990" cy="662" r="12" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="990" y="667" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">5</text>
+<text x="1010" y="667" font-size="14" font-weight="bold" fill="#ef6c00">Humedad (%)</text>
+<text x="984" y="692" font-size="13" fill="#616161">solo con calibración</text>
+<text x="30" y="732" font-size="13" fill="#212121">La humedad NO se mide directamente: el paso 5 solo existe con una calibración con fuente (muestras de humedad conocida por estufa).</text>
+<text x="30" y="751" font-size="13" fill="#212121">El oscilador de referencia (22 pF) compensa la temperatura y la alimentación. El valor 0.84 pF por unidad de εr es un modelo, no validado.</text>
+<line x1="30" y1="787" x2="60" y2="787" stroke="#c62828" stroke-width="3"/>
+<text x="68" y="792" font-size="13" fill="#212121">3V3 (3.3 V)</text>
+<line x1="169.6" y1="787" x2="199.6" y2="787" stroke="#212121" stroke-width="3"/>
+<text x="207.6" y="792" font-size="13" fill="#212121">GND (0 V)</text>
+<line x1="294.0" y1="787" x2="324.0" y2="787" stroke="#1565c0" stroke-width="3"/>
+<text x="332.0" y="792" font-size="13" fill="#212121">OUT_P: osc. de la sonda</text>
+<line x1="524.8" y1="787" x2="554.8" y2="787" stroke="#2e7d32" stroke-width="3"/>
+<text x="562.8" y="792" font-size="13" fill="#212121">OUT_R: osc. de referencia</text>
+<line x1="770.8" y1="787" x2="800.8" y2="787" stroke="#616161" stroke-width="3"/>
+<text x="808.8" y="792" font-size="13" fill="#212121">I2C (pantalla)</text>
+<line x1="933.1999999999999" y1="787" x2="963.1999999999999" y2="787" stroke="#b87333" stroke-width="3"/>
+<text x="971.1999999999999" y="792" font-size="13" fill="#212121">electrodos</text>
+<rect x="1065.1999999999998" y="782" width="30" height="8" rx="0" fill="#80deea" stroke="none" stroke-width="1.5" opacity="0.7"/>
+<text x="1103.1999999999998" y="792" font-size="13" fill="#212121">barniz</text>
+</svg>

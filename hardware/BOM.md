@@ -39,7 +39,7 @@ Esta versión lista **todo lo que lleva el prototipo que se presenta**, con refe
 | ID | Referencia exacta | Qué es / para qué | Cant. | Equivalente aceptable | ¿Encontrado? / Tienda / Precio |
 |---|---|---|---|---|---|
 | D1 | Placa de cobre de una cara. Preferida: **FR4 de 1.6 mm** (agotada en la tienda local). Disponible: **baquelita FR-2 19.9 × 9 cm** o 20 × 20 cm [ficha de la tienda] | Electrodos: dos tiras de 100 × 10 mm con 5 mm de separación | 1 | FR4 de una cara en otra tienda, o cinta de cobre conductiva de 10 mm. Si se usa baquelita, sellarla con barniz por ambas caras | En carrito 2026-11-28 · Electrónicos Caldas · COP$ 5.400 (SKU B1V19.9x9) |
-| D2 | Lámina de **acrílico de 3 mm**, mínimo 150 × 80 mm [genérico] | Base de la sonda | 1 | No está en la tienda local |  |
+| D2 | Lámina de **acrílico de 3 mm**, **recomendado 200 × 100 mm** [genérico]. Estimación: baquelita cortada a unos 120 × 45 mm + placa universal de 50 × 70 mm al lado + márgenes de 10 mm; 150 × 80 mm no alcanza | Base de la sonda | 1 | No está en la tienda local |  |
 | D3 | **Barniz o laca aislante** transparente [genérico] | Capa fina sobre los electrodos; anotar cuánto se aplica | 1 | No está en la tienda local |  |
 | D4 | **Recipiente plástico rígido, no metálico**, interior mínimo 140 × 65 mm y 30 mm de profundidad [genérico] | Recipiente de la muestra (volumen fijo, con marca de nivel) | 1 | Cualquier recipiente de cocina de esas medidas |  |
 | D5 | **Impreso universal 5 × 7 cm** (ref. PY-5CMx7CM) [ficha de la tienda] | Placa del oscilador del cabezal, soldada pegada a los electrodos. **Obligatoria** | 1 | — | Falta en el carrito · Electrónicos Caldas · COP$ 1.200 (16 u. el 2026-11-28) |

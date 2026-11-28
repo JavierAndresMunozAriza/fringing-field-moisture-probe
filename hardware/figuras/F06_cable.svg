@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Figura 6</title>
+<defs><pattern id="holes" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="2.2" fill="#a1887f"/></pattern></defs>
+<rect x="0" y="0" width="1200" height="940" fill="#ffffff"/>
+<text x="30.0" y="50.0" font-size="24" fill="#212121" font-weight="bold">Figura 6 — Cable del cabezal (4 hilos)</text>
+<text x="30.0" y="76.0" font-size="15" fill="#616161">Cable telefónico plano de 40–50 cm: extremo A soldado a la placa universal; extremo B con Dupont hembra enchufado en la ESP32</text>
+<line x1="30.0" y1="90.0" x2="1170.0" y2="90.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="906.0" x2="1170.0" y2="906.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="round"/>
+<text x="30.0" y="926.0" font-size="12" fill="#757575">Proyecto: sonda capacitiva de campo marginal · UNAL · Campos Electromagnéticos</text>
+<text x="40.0" y="118.0" font-size="15" fill="#212121" font-weight="bold">Extremo A — soldado a la placa universal</text>
+<text x="1170.0" y="118.0" font-size="15" fill="#212121" text-anchor="end" font-weight="bold">Extremo B — Dupont hembra enchufado (no se suelda)</text>
+<rect x="40.0" y="135.0" width="250.0" height="265.0" rx="4" fill="#eadfbd" stroke="#8d6e63" stroke-width="1.5"/>
+<rect x="40.0" y="135.0" width="250.0" height="265.0" rx="4" fill="url(#holes)" stroke="none" stroke-width="0"/>
+<line x1="55.0" y1="175.0" x2="265.0" y2="175.0" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<rect x="52.0" y="153.0" width="120.5" height="17.0" rx="0" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<text x="56.0" y="166.0" font-size="13" fill="#212121">pin 6 del 74HC14</text>
+<circle cx="265.0" cy="175.0" r="8" fill="#b87333" stroke="#6d4c41" stroke-width="1.5"/>
+<circle cx="265.0" cy="175.0" r="3" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<line x1="55.0" y1="235.0" x2="265.0" y2="235.0" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<rect x="52.0" y="213.0" width="84.6" height="17.0" rx="0" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<text x="56.0" y="226.0" font-size="13" fill="#212121">pin 7 (GND)</text>
+<circle cx="265.0" cy="235.0" r="8" fill="#b87333" stroke="#6d4c41" stroke-width="1.5"/>
+<circle cx="265.0" cy="235.0" r="3" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<line x1="55.0" y1="295.0" x2="265.0" y2="295.0" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/>
+<rect x="52.0" y="273.0" width="120.5" height="17.0" rx="0" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<text x="56.0" y="286.0" font-size="13" fill="#212121">pin 8 del 74HC14</text>
+<circle cx="265.0" cy="295.0" r="8" fill="#b87333" stroke="#6d4c41" stroke-width="1.5"/>
+<circle cx="265.0" cy="295.0" r="3" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<line x1="55.0" y1="355.0" x2="265.0" y2="355.0" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<rect x="52.0" y="333.0" width="90.1" height="17.0" rx="0" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<text x="56.0" y="346.0" font-size="13" fill="#212121">pin 14 (VCC)</text>
+<circle cx="265.0" cy="355.0" r="8" fill="#b87333" stroke="#6d4c41" stroke-width="1.5"/>
+<circle cx="265.0" cy="355.0" r="3" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<circle cx="215.0" cy="235.0" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<circle cx="215.0" cy="355.0" r="4.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+<path d="M215,235 L215,287 A8,8 0 0 1 215,303 L215,317" stroke="#212121" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M202,317 Q215,325 228,317" stroke="#212121" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="202.0" y1="329.0" x2="228.0" y2="329.0" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<line x1="215.0" y1="329.0" x2="215.0" y2="355.0" stroke="#c62828" stroke-width="2" stroke-linecap="round"/>
+<text x="233.0" y="345.0" font-size="15" fill="#c62828" font-weight="bold">+</text>
+<text x="233.0" y="322.0" font-size="15" fill="#212121" font-weight="bold">−</text>
+<rect x="108.0" y="302.0" width="92.0" height="31.0" rx="0" fill="#eadfbd" stroke="none" stroke-width="0"/>
+<text x="196.0" y="314.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">10 µF</text>
+<text x="196.0" y="328.0" font-size="13" fill="#212121" text-anchor="end">electrolítico</text>
+<path d="M265,175 L380,175 L450,239 L760,239 L820,175 L1000,175" stroke="#1565c0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M265,235 L380,235 L450,253 L760,253 L820,235 L1000,235" stroke="#212121" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M265,295 L380,295 L450,267 L760,267 L820,295 L1000,295" stroke="#2e7d32" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M265,355 L380,355 L450,281 L760,281 L820,355 L1000,355" stroke="#c62828" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300.0" y="165.0" width="54.0" height="20.0" rx="2" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="327.0" y="180.0" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">OUT_P</text>
+<rect x="830.0" y="165.0" width="54.0" height="20.0" rx="2" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="857.0" y="180.0" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">OUT_P</text>
+<rect x="895.0" y="167.0" width="50.0" height="16.0" rx="3" fill="#424242" stroke="#212121" stroke-width="1" fill-opacity="0.55"/>
+<rect x="1000.0" y="166.0" width="40.0" height="18.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<rect x="1036.0" y="172.0" width="8.0" height="6.0" rx="0" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<rect x="300.0" y="225.0" width="54.0" height="20.0" rx="2" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="327.0" y="240.0" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="830.0" y="225.0" width="54.0" height="20.0" rx="2" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="857.0" y="240.0" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="895.0" y="227.0" width="50.0" height="16.0" rx="3" fill="#424242" stroke="#212121" stroke-width="1" fill-opacity="0.55"/>
+<rect x="1000.0" y="226.0" width="40.0" height="18.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<rect x="1036.0" y="232.0" width="8.0" height="6.0" rx="0" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<rect x="300.0" y="285.0" width="54.0" height="20.0" rx="2" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="327.0" y="300.0" font-size="13" fill="#2e7d32" text-anchor="middle" font-weight="bold">OUT_R</text>
+<rect x="830.0" y="285.0" width="54.0" height="20.0" rx="2" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="857.0" y="300.0" font-size="13" fill="#2e7d32" text-anchor="middle" font-weight="bold">OUT_R</text>
+<rect x="895.0" y="287.0" width="50.0" height="16.0" rx="3" fill="#424242" stroke="#212121" stroke-width="1" fill-opacity="0.55"/>
+<rect x="1000.0" y="286.0" width="40.0" height="18.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<rect x="1036.0" y="292.0" width="8.0" height="6.0" rx="0" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<rect x="300.0" y="345.0" width="54.0" height="20.0" rx="2" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="327.0" y="360.0" font-size="13" fill="#c62828" text-anchor="middle" font-weight="bold">3V3</text>
+<rect x="830.0" y="345.0" width="54.0" height="20.0" rx="2" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="857.0" y="360.0" font-size="13" fill="#c62828" text-anchor="middle" font-weight="bold">3V3</text>
+<rect x="895.0" y="347.0" width="50.0" height="16.0" rx="3" fill="#424242" stroke="#212121" stroke-width="1" fill-opacity="0.55"/>
+<rect x="1000.0" y="346.0" width="40.0" height="18.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<rect x="1036.0" y="352.0" width="8.0" height="6.0" rx="0" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="1052.0" y="174.0" font-size="13" fill="#1565c0" font-weight="bold">J1 pin 4</text>
+<text x="1052.0" y="190.0" font-size="13" fill="#616161">(GPIO4)</text>
+<text x="1052.0" y="234.0" font-size="13" fill="#212121" font-weight="bold">J1 pin 22</text>
+<text x="1052.0" y="250.0" font-size="13" fill="#616161">(o J3 pin 1)</text>
+<text x="1052.0" y="294.0" font-size="13" fill="#2e7d32" font-weight="bold">J1 pin 5</text>
+<text x="1052.0" y="310.0" font-size="13" fill="#616161">(GPIO5)</text>
+<text x="1052.0" y="354.0" font-size="13" fill="#c62828" font-weight="bold">J1 pin 2</text>
+<text x="1052.0" y="370.0" font-size="13" fill="#616161">(o J1 pin 1)</text>
+<rect x="450.0" y="228.0" width="310.0" height="64.0" rx="8" fill="#e0e0e0" stroke="#9e9e9e" stroke-width="1.5"/>
+<path d="M596,222 L586,298 M610,222 L600,298" stroke="#ffffff" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="605.0" y1="212.0" x2="450.0" y2="212.0" stroke="#424242" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M450.0,212.0 L458.3,208.5 L458.3,215.5 Z" fill="#424242" stroke="none"/>
+<line x1="605.0" y1="212.0" x2="760.0" y2="212.0" stroke="#424242" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M760.0,212.0 L751.7,215.5 L751.7,208.5 Z" fill="#424242" stroke="none"/>
+<text x="605.0" y="206.0" font-size="14" fill="#424242" text-anchor="middle">40–50 cm</text>
+<text x="605.0" y="314.0" font-size="13" fill="#212121" text-anchor="middle">cable telefónico plano de 4 hilos</text>
+<text x="605.0" y="331.0" font-size="13" fill="#616161" text-anchor="middle">(colores reales desconocidos)</text>
+<text x="920.0" y="150.0" font-size="13" fill="#212121" text-anchor="middle">termoencogible 3 mm</text>
+<line x1="920.0" y1="154.0" x2="920.0" y2="166.0" stroke="#424242" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1020.0" y="388.0" font-size="13" fill="#212121" text-anchor="middle">Dupont hembra</text>
+<line x1="1020.0" y1="376.0" x2="1020.0" y2="366.0" stroke="#424242" stroke-width="1.2" stroke-linecap="round"/>
+<text x="40.0" y="422.0" font-size="13" fill="#212121">10 µF a la entrada del cable: + (pata larga) a 3V3, franja (−) a GND.</text>
+<text x="1170.0" y="412.0" font-size="13" fill="#616161" text-anchor="end">Pines de la ESP32: ver Figura 9</text>
+<text x="30.0" y="462.0" font-size="15" fill="#212121" font-weight="bold">Paso a paso del empalme</text>
+<line x1="270.0" y1="457.0" x2="292.0" y2="457.0" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<text x="298.0" y="462.0" font-size="13" fill="#212121">OUT_P</text>
+<line x1="358.0" y1="457.0" x2="380.0" y2="457.0" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<text x="386.0" y="462.0" font-size="13" fill="#212121">GND</text>
+<line x1="433.8" y1="457.0" x2="455.8" y2="457.0" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/>
+<text x="461.8" y="462.0" font-size="13" fill="#212121">OUT_R</text>
+<line x1="523.1" y1="457.0" x2="545.1" y2="457.0" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<text x="551.1" y="462.0" font-size="13" fill="#212121">3V3</text>
+<text x="594.5" y="462.0" font-size="13" fill="#616161">(colores de la guía, no del cable real)</text>
+<rect x="853.7" y="451.0" width="22.0" height="12.0" rx="0" fill="#fffde7" stroke="#9e9e9e" stroke-width="1"/>
+<text x="881.7" y="462.0" font-size="13" fill="#212121">cinta</text>
+<rect x="931.7" y="451.0" width="22.0" height="12.0" rx="0" fill="#424242" stroke="#212121" stroke-width="1" fill-opacity="0.55"/>
+<text x="959.7" y="462.0" font-size="13" fill="#212121">termoencogible</text>
+<rect x="30.0" y="475.0" width="220.0" height="182.0" rx="8" fill="#fafafa" stroke="#bdbdbd" stroke-width="1"/>
+<circle cx="50.0" cy="497.0" r="12" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="50.0" y="502.0" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="68.0" y="502.0" font-size="14" fill="#212121" font-weight="bold">Pelar ≈ 5 mm</text>
+<line x1="50.0" y1="560.0" x2="170.0" y2="560.0" stroke="#1565c0" stroke-width="12" stroke-linecap="butt"/>
+<line x1="170.0" y1="560.0" x2="210.0" y2="560.0" stroke="#b87333" stroke-width="5" stroke-linecap="butt"/>
+<line x1="190.0" y1="538.0" x2="170.0" y2="538.0" stroke="#424242" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M170.0,538.0 L178.3,534.5 L178.3,541.5 Z" fill="#424242" stroke="none"/>
+<line x1="190.0" y1="538.0" x2="210.0" y2="538.0" stroke="#424242" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M210.0,538.0 L201.7,541.5 L201.7,534.5 Z" fill="#424242" stroke="none"/>
+<text x="190.0" y="530.0" font-size="13" fill="#212121" text-anchor="middle">≈ 5 mm</text>
+<text x="42.0" y="606.0" font-size="13" fill="#212121">Quitar el aislante sin</text>
+<text x="42.0" y="624.0" font-size="13" fill="#212121">cortar los filamentos.</text>
+<rect x="260.0" y="475.0" width="220.0" height="182.0" rx="8" fill="#fafafa" stroke="#bdbdbd" stroke-width="1"/>
+<circle cx="280.0" cy="497.0" r="12" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="280.0" y="502.0" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="298.0" y="502.0" font-size="14" fill="#212121" font-weight="bold">Torcer y estañar</text>
+<line x1="280.0" y1="560.0" x2="400.0" y2="560.0" stroke="#1565c0" stroke-width="12" stroke-linecap="butt"/>
+<line x1="400.0" y1="560.0" x2="440.0" y2="560.0" stroke="#9e9e9e" stroke-width="6" stroke-linecap="round"/>
+<line x1="405.0" y1="557.0" x2="410.0" y2="563.0" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+<line x1="412.0" y1="557.0" x2="417.0" y2="563.0" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+<line x1="419.0" y1="557.0" x2="424.0" y2="563.0" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+<line x1="426.0" y1="557.0" x2="431.0" y2="563.0" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+<line x1="433.0" y1="557.0" x2="438.0" y2="563.0" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+<text x="446.0" y="540.0" font-size="13" fill="#212121" text-anchor="middle">estaño</text>
+<line x1="438.0" y1="545.0" x2="430.0" y2="554.0" stroke="#424242" stroke-width="1" stroke-linecap="round"/>
+<text x="272.0" y="606.0" font-size="13" fill="#212121">Torcer los filamentos y</text>
+<text x="272.0" y="624.0" font-size="13" fill="#212121">cubrir la punta con estaño.</text>
+<rect x="490.0" y="475.0" width="220.0" height="182.0" rx="8" fill="#fafafa" stroke="#bdbdbd" stroke-width="1"/>
+<circle cx="510.0" cy="497.0" r="12" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="510.0" y="502.0" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="528.0" y="502.0" font-size="14" fill="#212121" font-weight="bold">Tubo primero</text>
+<line x1="505.0" y1="560.0" x2="595.0" y2="560.0" stroke="#1565c0" stroke-width="8" stroke-linecap="butt"/>
+<line x1="595.0" y1="560.0" x2="610.0" y2="560.0" stroke="#9e9e9e" stroke-width="4" stroke-linecap="round"/>
+<rect x="520.0" y="552.0" width="48.0" height="16.0" rx="3" fill="#424242" stroke="#212121" stroke-width="1" fill-opacity="0.55"/>
+<line x1="562.0" y1="538.0" x2="526.0" y2="538.0" stroke="#212121" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M526.0,538.0 L534.3,534.5 L534.3,541.5 Z" fill="#212121" stroke="none"/>
+<line x1="630.0" y1="560.0" x2="640.0" y2="560.0" stroke="#9e9e9e" stroke-width="4" stroke-linecap="round"/>
+<line x1="640.0" y1="560.0" x2="670.0" y2="560.0" stroke="#1565c0" stroke-width="6" stroke-linecap="butt"/>
+<rect x="670.0" y="551.0" width="28.0" height="18.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="502.0" y="606.0" font-size="13" fill="#212121">Meter el tubo en el hilo</text>
+<text x="502.0" y="624.0" font-size="13" fill="#212121">ANTES de soldar: después</text>
+<text x="502.0" y="642.0" font-size="13" fill="#212121">ya no se puede.</text>
+<rect x="720.0" y="475.0" width="220.0" height="182.0" rx="8" fill="#fafafa" stroke="#bdbdbd" stroke-width="1"/>
+<circle cx="740.0" cy="497.0" r="12" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="740.0" y="502.0" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="758.0" y="502.0" font-size="14" fill="#212121" font-weight="bold">Soldar la unión</text>
+<line x1="735.0" y1="560.0" x2="825.0" y2="560.0" stroke="#1565c0" stroke-width="8" stroke-linecap="butt"/>
+<rect x="750.0" y="552.0" width="48.0" height="16.0" rx="3" fill="#424242" stroke="#212121" stroke-width="1" fill-opacity="0.55"/>
+<line x1="820.0" y1="558.0" x2="855.0" y2="558.0" stroke="#9e9e9e" stroke-width="4" stroke-linecap="round"/>
+<line x1="830.0" y1="562.0" x2="865.0" y2="562.0" stroke="#9e9e9e" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="842" cy="560" rx="16" ry="7" fill="#bdbdbd" stroke="#757575" stroke-width="1"/>
+<line x1="865.0" y1="560.0" x2="900.0" y2="560.0" stroke="#1565c0" stroke-width="6" stroke-linecap="butt"/>
+<rect x="900.0" y="551.0" width="28.0" height="18.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="842.0" y="540.0" font-size="13" fill="#212121" text-anchor="middle">soldadura</text>
+<text x="732.0" y="606.0" font-size="13" fill="#212121">Lado A: hilo al pad.</text>
+<text x="732.0" y="624.0" font-size="13" fill="#212121">Lado B: hilo a medio</text>
+<text x="732.0" y="642.0" font-size="13" fill="#212121">cable Dupont hembra.</text>
+<rect x="950.0" y="475.0" width="220.0" height="182.0" rx="8" fill="#fafafa" stroke="#bdbdbd" stroke-width="1"/>
+<circle cx="970.0" cy="497.0" r="12" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="970.0" y="502.0" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="988.0" y="502.0" font-size="14" fill="#212121" font-weight="bold">Encoger el tubo</text>
+<line x1="965.0" y1="560.0" x2="1055.0" y2="560.0" stroke="#1565c0" stroke-width="8" stroke-linecap="butt"/>
+<line x1="1090.0" y1="560.0" x2="1130.0" y2="560.0" stroke="#1565c0" stroke-width="6" stroke-linecap="butt"/>
+<rect x="1045.0" y="552.0" width="52.0" height="16.0" rx="4" fill="#424242" stroke="#212121" stroke-width="1" fill-opacity="0.75"/>
+<rect x="1130.0" y="551.0" width="28.0" height="18.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<path d="M1056,540 q4,-5 0,-10 q-4,-5 0,-10" stroke="#ef6c00" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1071,540 q4,-5 0,-10 q-4,-5 0,-10" stroke="#ef6c00" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1086,540 q4,-5 0,-10 q-4,-5 0,-10" stroke="#ef6c00" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="962.0" y="606.0" font-size="13" fill="#212121">Tubo sobre la unión;</text>
+<text x="962.0" y="624.0" font-size="13" fill="#212121">aire caliente o cautín</text>
+<text x="962.0" y="642.0" font-size="13" fill="#212121">cerca, sin tocarlo.</text>
+<rect x="30.0" y="676.0" width="500.0" height="220.0" rx="8" fill="#ffffff" stroke="#9e9e9e" stroke-width="1"/>
+<text x="45.0" y="700.0" font-size="15" fill="#212121" font-weight="bold">Procedimiento completo (cada uno de los 4 hilos)</text>
+<circle cx="56.0" cy="723.0" r="10" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="56.0" y="727.3" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="74.0" y="728.0" font-size="13" fill="#212121">Identificar los hilos con el multímetro y rotularlos con cinta.</text>
+<circle cx="56.0" cy="747.0" r="10" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="56.0" y="751.3" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="74.0" y="752.0" font-size="13" fill="#212121">Pelar ≈ 5 mm de cada hilo en los dos extremos.</text>
+<circle cx="56.0" cy="771.0" r="10" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="56.0" y="775.3" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="74.0" y="776.0" font-size="13" fill="#212121">Torcer los filamentos y estañar la punta.</text>
+<circle cx="56.0" cy="795.0" r="10" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="56.0" y="799.3" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="74.0" y="800.0" font-size="13" fill="#212121">Lado ESP32: meter el termoencogible de 3 mm ANTES de soldar.</text>
+<circle cx="56.0" cy="819.0" r="10" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="56.0" y="823.3" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="74.0" y="824.0" font-size="13" fill="#212121">Soldar: lado A al pad; lado B a medio cable Dupont hembra.</text>
+<circle cx="56.0" cy="843.0" r="10" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="56.0" y="847.3" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="74.0" y="848.0" font-size="13" fill="#212121">Encoger el tubo con aire caliente o el cautín, sin tocarlo.</text>
+<circle cx="56.0" cy="867.0" r="10" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="56.0" y="871.3" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<text x="74.0" y="872.0" font-size="13" fill="#212121">Probar continuidad pad ↔ Dupont en los 4 hilos.</text>
+<rect x="545.0" y="676.0" width="310.0" height="220.0" rx="8" fill="#ffffff" stroke="#9e9e9e" stroke-width="1"/>
+<text x="560.0" y="700.0" font-size="15" fill="#212121" font-weight="bold">Identificar cada hilo</text>
+<line x1="600.0" y1="772.0" x2="810.0" y2="772.0" stroke="#9e9e9e" stroke-width="9" stroke-linecap="butt"/>
+<path d="M700,764 L694,780 M710,764 L704,780" stroke="#ffffff" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="586.0" y="777.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">A</text>
+<text x="824.0" y="777.0" font-size="14" fill="#212121" font-weight="bold">B</text>
+<rect x="670.0" y="708.0" width="72.0" height="46.0" rx="6" fill="#ffe082" stroke="#5d4037" stroke-width="1.5"/>
+<rect x="678.0" y="714.0" width="56.0" height="19.0" rx="0" fill="#cfd8dc" stroke="#5d4037" stroke-width="1"/>
+<text x="706.0" y="728.0" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">•)))</text>
+<circle cx="706.0" cy="744.0" r="6" fill="#ffffff" stroke="#5d4037" stroke-width="1.2"/>
+<path d="M680,754 C660,770 615,760 604,770" stroke="#c62828" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M732,754 C752,770 795,760 806,770" stroke="#212121" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560.0" y="808.0" font-size="13" fill="#212121">1. Multímetro en continuidad (pitido).</text>
+<text x="560.0" y="825.0" font-size="13" fill="#212121">2. Una punta en un hilo del extremo A;</text>
+<text x="576.0" y="842.0" font-size="13" fill="#212121">la otra prueba los hilos del extremo B.</text>
+<text x="560.0" y="859.0" font-size="13" fill="#212121">3. Pita = mismo hilo: rotular con cinta</text>
+<text x="576.0" y="876.0" font-size="13" fill="#212121">en ambos extremos (OUT_P, GND…).</text>
+<rect x="870.0" y="676.0" width="300.0" height="220.0" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="885.0" y="700.0" font-size="15" fill="#c62828" font-weight="bold">⚠ Error común</text>
+<text x="885.0" y="726.0" font-size="13" fill="#212121">✗ No soldar los hilos a los pines de</text>
+<text x="901.0" y="745.0" font-size="13" fill="#212121">la ESP32: van con Dupont hembra.</text>
+<text x="885.0" y="764.0" font-size="13" fill="#212121">✗ No invertir 3V3 y GND: revisar la</text>
+<text x="901.0" y="783.0" font-size="13" fill="#212121">cinta y el multímetro antes de</text>
+<text x="901.0" y="802.0" font-size="13" fill="#212121">conectar el USB.</text>
+<text x="885.0" y="821.0" font-size="13" fill="#212121">✗ Electrolítico: pata larga (+) a 3V3,</text>
+<text x="901.0" y="840.0" font-size="13" fill="#212121">franja (−) a GND.</text>
+</svg>

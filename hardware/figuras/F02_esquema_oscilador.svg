@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="DejaVu Sans, Arial, sans-serif">
+<desc>Esquema eléctrico completo de la placa del oscilador 74HC14 de la sonda capacitiva de campo marginal.</desc>
+<rect x="0" y="0" width="1200" height="900" fill="#ffffff"/>
+<text x="30" y="48" font-size="24" font-weight="bold" fill="#212121">Figura 2 — Esquema eléctrico de la placa del oscilador</text>
+<text x="30" y="72" font-size="15" fill="#616161">74HC14 (U1) alimentado a 3.3 V: oscilador de la sonda, oscilador de referencia, dos búferes y el cable J1 hacia la ESP32-S3</text>
+<text x="30" y="884" font-size="12" fill="#616161">Proyecto: sonda capacitiva de campo marginal · UNAL · Campos Electromagnéticos</text>
+<rect x="30" y="88" width="860" height="590" rx="8" fill="none" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="44" y="108" font-size="14" font-weight="bold" fill="#616161">Placa del oscilador (cabezal)</text>
+<text x="345" y="130" font-size="13" font-weight="bold" fill="#1565c0">Oscilador de la SONDA (compuerta 1)</text>
+<line class="pin" data-term="R1.1" x1="190" y1="140" x2="215" y2="140" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<line class="pin" data-term="R1.2" x1="290" y1="140" x2="265" y2="140" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<rect x="215" y="132" width="50" height="16" rx="0" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="240" y="126" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">R1 (R_sonda) ≈ 98 kΩ</text>
+<polyline class="wire" points="140,200 140,140 190,140" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="290,140 330,140 330,200" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="gate" data-gate="U1A" data-in="1" data-out="2">
+<polygon points="200,172 200,228 256,200" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="261" cy="200" r="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M199.36 206.0 H221.86 V194.0 H235.36 M212.86 206.0 V194.0 H221.86" stroke="#212121" stroke-width="1.5" fill="none"/>
+<line class="pin" data-term="U1.1" x1="176" y1="200" x2="200" y2="200" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.1" x="188" y="192" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">1</text>
+<line class="pin" data-term="U1.2" x1="290" y1="200" x2="266" y2="200" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.2" x="278" y="192" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">2</text>
+</g>
+<text x="219.6" y="245" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">U1A</text>
+<polyline class="wire" points="140,200 176,200" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="290,200 330,200" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="junction" cx="140" cy="200" r="5" fill="#616161"/>
+<circle class="junction" cx="330" cy="200" r="5" fill="#616161"/>
+<g class="gate" data-gate="U1C" data-in="5" data-out="6">
+<polygon points="420,172 420,228 476,200" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="481" cy="200" r="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M419.36 206.0 H441.86 V194.0 H455.36 M432.86 206.0 V194.0 H441.86" stroke="#212121" stroke-width="1.5" fill="none"/>
+<line class="pin" data-term="U1.5" x1="396" y1="200" x2="420" y2="200" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.5" x="408" y="192" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">5</text>
+<line class="pin" data-term="U1.6" x1="510" y1="200" x2="486" y2="200" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.6" x="498" y="192" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">6</text>
+</g>
+<text x="439.6" y="245" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">U1C</text>
+<polyline class="wire" points="330,200 396,200" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="262" font-size="13" text-anchor="middle" fill="#616161">búfer de la sonda</text>
+<polyline class="wire" points="140,200 70,200 70,282 85,282" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125 277 A20 20 0 0 1 165 277" stroke="#b87333" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<path d="M113 277 A32 32 0 0 1 177 277" stroke="#b87333" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<path d="M101 277 A44 44 0 0 1 189 277" stroke="#b87333" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<rect x="85" y="277" width="50" height="10" rx="0" fill="#b87333" stroke="#8d5524" stroke-width="1.5"/>
+<rect x="155" y="277" width="50" height="10" rx="0" fill="#b87333" stroke="#8d5524" stroke-width="1.5"/>
+<line class="pin" data-term="CS.E1" x1="85" y1="282" x2="86" y2="282" stroke="#b87333" stroke-width="1"/>
+<line class="pin" data-term="CS.E2" x1="205" y1="282" x2="204" y2="282" stroke="#b87333" stroke-width="1"/>
+<polyline class="wire" points="205,282 240,282 240,294" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="power" data-net="GND" data-pt="240,294">
+<line x1="240" y1="294" x2="240" y2="304" stroke="#212121" stroke-width="3"/>
+<line x1="228" y1="304" x2="252" y2="304" stroke="#212121" stroke-width="2.5"/>
+<line x1="232" y1="309" x2="248" y2="309" stroke="#212121" stroke-width="2.5"/>
+<line x1="236" y1="314" x2="244" y2="314" stroke="#212121" stroke-width="2.5"/>
+</g>
+<text x="110" y="306" font-size="13" text-anchor="middle" font-weight="bold" fill="#b87333">E1</text>
+<text x="180" y="306" font-size="13" text-anchor="middle" font-weight="bold" fill="#b87333">E2</text>
+<text x="48" y="330" font-size="13" fill="#b87333">C_sonda = electrodos E1–E2 (cobre)</text>
+<text x="48" y="348" font-size="13" fill="#b87333">≈ 0.84 pF por unidad de εr (modelo no validado)</text>
+<text x="48" y="366" font-size="13" fill="#ef6c00">Fases 1 y 2 (protoboard): en lugar de E1/E2 va</text>
+<text x="48" y="384" font-size="13" fill="#ef6c00">un capacitor de 22 pF del pin 1 a GND.</text>
+<text x="345" y="395" font-size="13" font-weight="bold" fill="#2e7d32">Oscilador de REFERENCIA (compuerta 2)</text>
+<line class="pin" data-term="R2.1" x1="190" y1="420" x2="215" y2="420" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<line class="pin" data-term="R2.2" x1="290" y1="420" x2="265" y2="420" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<rect x="215" y="412" width="50" height="16" rx="0" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="240" y="406" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">R2 (R_ref) ≈ 47 kΩ</text>
+<polyline class="wire" points="140,480 140,420 190,420" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="290,420 330,420 330,480" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="gate" data-gate="U1B" data-in="3" data-out="4">
+<polygon points="200,452 200,508 256,480" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="261" cy="480" r="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M199.36 486.0 H221.86 V474.0 H235.36 M212.86 486.0 V474.0 H221.86" stroke="#212121" stroke-width="1.5" fill="none"/>
+<line class="pin" data-term="U1.3" x1="176" y1="480" x2="200" y2="480" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.3" x="188" y="472" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">3</text>
+<line class="pin" data-term="U1.4" x1="290" y1="480" x2="266" y2="480" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.4" x="278" y="472" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">4</text>
+</g>
+<text x="219.6" y="525" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">U1B</text>
+<polyline class="wire" points="140,480 176,480" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="290,480 330,480" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="junction" cx="140" cy="480" r="5" fill="#616161"/>
+<circle class="junction" cx="330" cy="480" r="5" fill="#616161"/>
+<g class="gate" data-gate="U1D" data-in="9" data-out="8">
+<polygon points="420,452 420,508 476,480" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="481" cy="480" r="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M419.36 486.0 H441.86 V474.0 H455.36 M432.86 486.0 V474.0 H441.86" stroke="#212121" stroke-width="1.5" fill="none"/>
+<line class="pin" data-term="U1.9" x1="396" y1="480" x2="420" y2="480" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.9" x="408" y="472" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">9</text>
+<line class="pin" data-term="U1.8" x1="510" y1="480" x2="486" y2="480" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.8" x="498" y="472" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">8</text>
+</g>
+<text x="439.6" y="525" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">U1D</text>
+<polyline class="wire" points="330,480 396,480" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="542" font-size="13" text-anchor="middle" fill="#616161">búfer de la referencia</text>
+<polyline class="wire" points="140,480 140,515" fill="none" stroke="#616161" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="pin" data-term="C1.1" x1="140" y1="515" x2="140" y2="528.5" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<line class="pin" data-term="C1.2" x1="140" y1="552" x2="140" y2="538.5" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<line x1="124" y1="528.5" x2="156" y2="528.5" stroke="#212121" stroke-width="3"/>
+<line x1="124" y1="538.5" x2="156" y2="538.5" stroke="#212121" stroke-width="3"/>
+<g class="power" data-net="GND" data-pt="140,552">
+<line x1="140" y1="552" x2="140" y2="562" stroke="#212121" stroke-width="3"/>
+<line x1="128" y1="562" x2="152" y2="562" stroke="#212121" stroke-width="2.5"/>
+<line x1="132" y1="567" x2="148" y2="567" stroke="#212121" stroke-width="2.5"/>
+<line x1="136" y1="572" x2="144" y2="572" stroke="#212121" stroke-width="2.5"/>
+</g>
+<text x="116" y="530" font-size="13" text-anchor="end" font-weight="bold" fill="#212121">C1</text>
+<text x="116" y="548" font-size="13" text-anchor="end" font-weight="bold" fill="#212121">22 pF</text>
+<rect x="770" y="210" width="46" height="210" rx="4" fill="#f5f5f5" stroke="#212121" stroke-width="2"/>
+<line class="pin" data-term="J1.1" x1="748" y1="235" x2="770" y2="235" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="J1.1" x="793" y="240" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">1</text>
+<line class="pin" data-term="J1.2" x1="748" y1="285" x2="770" y2="285" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="J1.2" x="793" y="290" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">2</text>
+<line class="pin" data-term="J1.3" x1="748" y1="335" x2="770" y2="335" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="J1.3" x="793" y="340" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">3</text>
+<line class="pin" data-term="J1.4" x1="748" y1="395" x2="770" y2="395" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="J1.4" x="793" y="400" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">4</text>
+<text x="822" y="240" font-size="13" font-weight="bold" fill="#1565c0">OUT_P</text>
+<text x="822" y="290" font-size="13" font-weight="bold" fill="#212121">GND</text>
+<text x="822" y="340" font-size="13" font-weight="bold" fill="#2e7d32">OUT_R</text>
+<text x="822" y="400" font-size="13" font-weight="bold" fill="#c62828">3V3</text>
+<text x="793" y="178" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">J1: cable de 4 hilos</text>
+<text x="793" y="195" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">hacia la ESP32-S3</text>
+<polyline class="wire" points="510,200 650,200 650,235 748,235" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="191" font-size="13" text-anchor="middle" font-weight="bold" fill="#1565c0">OUT_P</text>
+<polyline class="wire" points="510,480 650,480 650,335 748,335" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="471" font-size="13" text-anchor="middle" font-weight="bold" fill="#2e7d32">OUT_R</text>
+<polyline class="wire" points="748,285 715,285 715,293" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="power" data-net="GND" data-pt="715,293">
+<line x1="715" y1="293" x2="715" y2="303" stroke="#212121" stroke-width="3"/>
+<line x1="703" y1="303" x2="727" y2="303" stroke="#212121" stroke-width="2.5"/>
+<line x1="707" y1="308" x2="723" y2="308" stroke="#212121" stroke-width="2.5"/>
+<line x1="711" y1="313" x2="719" y2="313" stroke="#212121" stroke-width="2.5"/>
+</g>
+<polyline class="wire" points="748,395 720,395" fill="none" stroke="#c62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="720,395 690,395" fill="none" stroke="#c62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="power" data-net="3V3" data-pt="690,395">
+<line x1="690" y1="395" x2="690" y2="381" stroke="#c62828" stroke-width="3"/>
+<line x1="678" y1="381" x2="702" y2="381" stroke="#c62828" stroke-width="3"/>
+<text x="690" y="374" font-size="13" text-anchor="middle" font-weight="bold" fill="#c62828">3V3</text>
+</g>
+<circle class="junction" cx="720" cy="395" r="5" fill="#c62828"/>
+<polyline class="wire" points="720,395 720,420" fill="none" stroke="#c62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="pin" data-term="C3.+" x1="720" y1="420" x2="720" y2="440.0" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<line class="pin" data-term="C3.-" x1="720" y1="470" x2="720" y2="450.0" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<line x1="704" y1="440.0" x2="736" y2="440.0" stroke="#212121" stroke-width="3"/>
+<path d="M704 454.0 Q720 446.0 736 454.0" stroke="#212121" stroke-width="3" fill="none"/>
+<text x="698" y="436.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#c62828">+</text>
+<g class="power" data-net="GND" data-pt="720,470">
+<line x1="720" y1="470" x2="720" y2="480" stroke="#212121" stroke-width="3"/>
+<line x1="708" y1="480" x2="732" y2="480" stroke="#212121" stroke-width="2.5"/>
+<line x1="712" y1="485" x2="728" y2="485" stroke="#212121" stroke-width="2.5"/>
+<line x1="716" y1="490" x2="724" y2="490" stroke="#212121" stroke-width="2.5"/>
+</g>
+<text x="746" y="440" font-size="13" font-weight="bold" fill="#212121">C3 10 µF</text>
+<text x="746" y="458" font-size="13" font-weight="bold" fill="#212121">electrolítico</text>
+<text x="746" y="474" font-size="13" fill="#616161">a la entrada</text>
+<text x="746" y="492" font-size="13" fill="#616161">del cable</text>
+<text x="196" y="598" font-size="13" font-weight="bold" fill="#c62828">Alimentación de U1</text>
+<g class="power" data-net="3V3" data-pt="150,620">
+<line x1="150" y1="620" x2="150" y2="606" stroke="#c62828" stroke-width="3"/>
+<line x1="138" y1="606" x2="162" y2="606" stroke="#c62828" stroke-width="3"/>
+<text x="150" y="599" font-size="13" text-anchor="middle" font-weight="bold" fill="#c62828">3V3</text>
+</g>
+<polyline class="wire" points="150,620 150,625" fill="none" stroke="#c62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="junction" cx="150" cy="625" r="5" fill="#c62828"/>
+<polyline class="wire" points="150,625 236,625" fill="none" stroke="#c62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="150,625 150,632" fill="none" stroke="#c62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="pin" data-term="C2.1" x1="150" y1="632" x2="150" y2="638.5" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<line class="pin" data-term="C2.2" x1="150" y1="655" x2="150" y2="648.5" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<line x1="134" y1="638.5" x2="166" y2="638.5" stroke="#212121" stroke-width="3"/>
+<line x1="134" y1="648.5" x2="166" y2="648.5" stroke="#212121" stroke-width="3"/>
+<polyline class="wire" points="150,655 150,660" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="junction" cx="150" cy="660" r="5" fill="#212121"/>
+<polyline class="wire" points="150,660 236,660" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="150,660 150,664" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="power" data-net="GND" data-pt="150,664">
+<line x1="150" y1="664" x2="150" y2="674" stroke="#212121" stroke-width="3"/>
+<line x1="138" y1="674" x2="162" y2="674" stroke="#212121" stroke-width="2.5"/>
+<line x1="142" y1="679" x2="158" y2="679" stroke="#212121" stroke-width="2.5"/>
+<line x1="146" y1="684" x2="154" y2="684" stroke="#212121" stroke-width="2.5"/>
+</g>
+<text x="124" y="640" font-size="13" text-anchor="end" font-weight="bold" fill="#212121">C2</text>
+<text x="124" y="658" font-size="13" text-anchor="end" font-weight="bold" fill="#212121">100 nF</text>
+<rect x="260" y="610" width="96" height="62" rx="3" fill="#f5f5f5" stroke="#212121" stroke-width="2"/>
+<text x="308" y="633" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">U1</text>
+<text x="308" y="651" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">VCC / GND</text>
+<line class="pin" data-term="U1.14" x1="236" y1="625" x2="260" y2="625" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.14" x="248" y="618" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">14</text>
+<line class="pin" data-term="U1.7" x1="236" y1="660" x2="260" y2="660" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.7" x="248" y="653" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">7</text>
+<text x="390" y="588" font-size="13" font-weight="bold" fill="#616161">Compuertas sin usar</text>
+<g class="gate" data-gate="" data-in="11" data-out="10">
+<polygon points="470,594 470,630 506,612" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="511" cy="612" r="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M469.58857142857147 615.8571428571429 H484.0528571428572 V608.1428571428571 H492.7314285714286 M478.26714285714286 615.8571428571429 V608.1428571428571 H484.0528571428572" stroke="#212121" stroke-width="1.5" fill="none"/>
+<line class="pin" data-term="U1.11" x1="446" y1="612" x2="470" y2="612" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.11" x="458" y="604" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">11</text>
+<line class="pin" data-term="U1.10" x1="540" y1="612" x2="516" y2="612" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.10" x="528" y="604" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">10</text>
+</g>
+<text x="482.6" y="647" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121"></text>
+<g class="gate" data-gate="" data-in="13" data-out="12">
+<polygon points="470,634 470,670 506,652" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="511" cy="652" r="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M469.58857142857147 655.8571428571429 H484.0528571428572 V648.1428571428571 H492.7314285714286 M478.26714285714286 655.8571428571429 V648.1428571428571 H484.0528571428572" stroke="#212121" stroke-width="1.5" fill="none"/>
+<line class="pin" data-term="U1.13" x1="446" y1="652" x2="470" y2="652" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.13" x="458" y="644" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">13</text>
+<line class="pin" data-term="U1.12" x1="540" y1="652" x2="516" y2="652" stroke="#616161" stroke-width="3" stroke-linecap="round"/>
+<text class="pinnum" data-for="U1.12" x="528" y="644" font-size="13" font-weight="bold" text-anchor="middle" fill="#616161">12</text>
+</g>
+<text x="482.6" y="687" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121"></text>
+<polyline class="wire" points="446,612 420,612 420,652" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="446,652 420,652" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline class="wire" points="420,652 420,656" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="junction" cx="420" cy="652" r="5" fill="#212121"/>
+<g class="power" data-net="GND" data-pt="420,656">
+<line x1="420" y1="656" x2="420" y2="666" stroke="#212121" stroke-width="3"/>
+<line x1="408" y1="666" x2="432" y2="666" stroke="#212121" stroke-width="2.5"/>
+<line x1="412" y1="671" x2="428" y2="671" stroke="#212121" stroke-width="2.5"/>
+<line x1="416" y1="676" x2="424" y2="676" stroke="#212121" stroke-width="2.5"/>
+</g>
+<g class="nc" data-pt="540,612">
+<line x1="534" y1="606" x2="546" y2="618" stroke="#ef6c00" stroke-width="2.5"/>
+<line x1="534" y1="618" x2="546" y2="606" stroke="#ef6c00" stroke-width="2.5"/>
+</g>
+<g class="nc" data-pt="540,652">
+<line x1="534" y1="646" x2="546" y2="658" stroke="#ef6c00" stroke-width="2.5"/>
+<line x1="534" y1="658" x2="546" y2="646" stroke="#ef6c00" stroke-width="2.5"/>
+</g>
+<text x="558" y="617" font-size="13" fill="#616161">U1E: entrada 11 a GND, salida 10 libre</text>
+<text x="558" y="657" font-size="13" fill="#616161">U1F: entrada 13 a GND, salida 12 libre</text>
+<text x="558" y="588" font-size="13" fill="#616161">(las entradas nunca se dejan al aire)</text>
+<rect x="908" y="88" width="262" height="590" rx="8" fill="#fafafa" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="922" y="114" font-size="16" font-weight="bold" fill="#212121">Cómo leerlo</text>
+<circle cx="934" cy="139" r="11" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="934" y="144" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">1</text>
+<text x="954" y="144" font-size="13" fill="#212121">Cada línea es un cable. Un punto</text>
+<text x="954" y="161" font-size="13" fill="#212121">relleno ● une cables; si dos</text>
+<text x="954" y="178" font-size="13" fill="#212121">líneas se cruzan sin punto, NO</text>
+<text x="954" y="195" font-size="13" fill="#212121">están conectadas.</text>
+<circle cx="934" cy="216" r="11" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="934" y="221" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">2</text>
+<text x="954" y="221" font-size="13" fill="#212121">Los números grises junto a cada</text>
+<text x="954" y="238" font-size="13" fill="#212121">compuerta son los pines del</text>
+<text x="954" y="255" font-size="13" fill="#212121">chip U1 (74HC14).</text>
+<circle cx="934" cy="276" r="11" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="934" y="281" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text>
+<text x="954" y="281" font-size="13" fill="#212121">Todos los símbolos de tierra son</text>
+<text x="954" y="298" font-size="13" fill="#212121">el mismo nodo GND; todas las</text>
+<text x="954" y="315" font-size="13" fill="#212121">flechas «3V3» son el mismo</text>
+<text x="954" y="332" font-size="13" fill="#212121">nodo de 3.3 V.</text>
+<circle cx="934" cy="353" r="11" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="934" y="358" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">4</text>
+<text x="954" y="358" font-size="13" fill="#212121">Oscilador = compuerta + R de la</text>
+<text x="954" y="375" font-size="13" fill="#212121">salida a la entrada + capacitor</text>
+<text x="954" y="392" font-size="13" fill="#212121">de la entrada a GND.</text>
+<circle cx="934" cy="413" r="11" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="934" y="418" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">5</text>
+<text x="954" y="418" font-size="13" fill="#212121">U1A…U1F son las compuertas</text>
+<text x="954" y="435" font-size="13" fill="#212121">1…6 del mismo chip; su</text>
+<text x="954" y="452" font-size="13" fill="#212121">alimentación (pines 14 y 7) se</text>
+<text x="954" y="469" font-size="13" fill="#212121">dibuja aparte.</text>
+<text x="922" y="499" font-size="14" font-weight="bold" fill="#212121">Leyenda</text>
+<line x1="924" y1="514" x2="960" y2="514" stroke="#c62828" stroke-width="3"/>
+<text x="970" y="519" font-size="13" fill="#212121">3V3 (3.3 V)</text>
+<line x1="924" y1="533" x2="960" y2="533" stroke="#212121" stroke-width="3"/>
+<text x="970" y="538" font-size="13" fill="#212121">GND (0 V)</text>
+<line x1="924" y1="552" x2="960" y2="552" stroke="#1565c0" stroke-width="3"/>
+<text x="970" y="557" font-size="13" fill="#212121">OUT_P → GPIO4</text>
+<line x1="924" y1="571" x2="960" y2="571" stroke="#2e7d32" stroke-width="3"/>
+<text x="970" y="576" font-size="13" fill="#212121">OUT_R → GPIO5</text>
+<line x1="924" y1="590" x2="960" y2="590" stroke="#616161" stroke-width="3"/>
+<text x="970" y="595" font-size="13" fill="#212121">señal interna</text>
+<line x1="924" y1="609" x2="960" y2="609" stroke="#b87333" stroke-width="3"/>
+<text x="970" y="614" font-size="13" fill="#212121">electrodos (sonda)</text>
+<circle cx="942" cy="628" r="5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<text x="970" y="633" font-size="13" fill="#212121">unión de cables</text>
+<line x1="936" y1="641" x2="948" y2="653" stroke="#ef6c00" stroke-width="2.5"/>
+<line x1="936" y1="653" x2="948" y2="641" stroke="#ef6c00" stroke-width="2.5"/>
+<text x="970" y="652" font-size="13" fill="#212121">pin sin conectar</text>
+<rect x="30" y="682" width="1140" height="26" rx="0" fill="#eceff1" stroke="none" stroke-width="1.5"/>
+<text x="40" y="700" font-size="14" font-weight="bold" fill="#212121">Ref.</text>
+<text x="140" y="700" font-size="14" font-weight="bold" fill="#212121">Valor</text>
+<text x="470" y="700" font-size="14" font-weight="bold" fill="#212121">Función en el circuito</text>
+<text x="40" y="722" font-size="13" font-weight="bold" fill="#212121">U1</text>
+<text x="140" y="722" font-size="13" fill="#212121">74HC14 (DIP-14, serie HC, no HCT)</text>
+<text x="470" y="722" font-size="13" fill="#212121">6 compuertas Schmitt inversoras; U1A…U1F = compuertas 1…6</text>
+<rect x="30" y="727" width="1140" height="19" rx="0" fill="#f7f9fa" stroke="none" stroke-width="1.5"/>
+<text x="40" y="741" font-size="13" font-weight="bold" fill="#212121">R1</text>
+<text x="140" y="741" font-size="13" fill="#212121">≈ 98 kΩ, 1 % (R_sonda, se ajusta)</text>
+<text x="470" y="741" font-size="13" fill="#212121">realimentación del oscilador de la sonda: pin 2 → pin 1</text>
+<text x="40" y="760" font-size="13" font-weight="bold" fill="#212121">R2</text>
+<text x="140" y="760" font-size="13" fill="#212121">≈ 47 kΩ, 1 % (R_ref)</text>
+<text x="470" y="760" font-size="13" fill="#212121">realimentación del oscilador de referencia: pin 4 → pin 3</text>
+<rect x="30" y="765" width="1140" height="19" rx="0" fill="#f7f9fa" stroke="none" stroke-width="1.5"/>
+<text x="40" y="779" font-size="13" font-weight="bold" fill="#212121">C1</text>
+<text x="140" y="779" font-size="13" fill="#212121">22 pF, 5 %, C0G/NP0 (C_ref)</text>
+<text x="470" y="779" font-size="13" fill="#212121">capacitor del oscilador de referencia: pin 3 → GND</text>
+<text x="40" y="798" font-size="13" font-weight="bold" fill="#212121">E1–E2</text>
+<text x="140" y="798" font-size="13" fill="#212121">electrodos de cobre (C_sonda)</text>
+<text x="470" y="798" font-size="13" fill="#212121">capacitor del oscilador de la sonda: E1 al pin 1, E2 a GND</text>
+<rect x="30" y="803" width="1140" height="19" rx="0" fill="#f7f9fa" stroke="none" stroke-width="1.5"/>
+<text x="40" y="817" font-size="13" font-weight="bold" fill="#212121">C2</text>
+<text x="140" y="817" font-size="13" fill="#212121">100 nF cerámico (no polarizado)</text>
+<text x="470" y="817" font-size="13" fill="#212121">desacople entre pin 14 y pin 7, lo más pegado al chip</text>
+<text x="40" y="836" font-size="13" font-weight="bold" fill="#212121">C3</text>
+<text x="140" y="836" font-size="13" fill="#212121">10 µF electrolítico (polarizado)</text>
+<text x="470" y="836" font-size="13" fill="#212121">a la entrada del cable: pata larga (+) a 3V3, franja (−) a GND</text>
+<rect x="30" y="841" width="1140" height="19" rx="0" fill="#f7f9fa" stroke="none" stroke-width="1.5"/>
+<text x="40" y="855" font-size="13" font-weight="bold" fill="#212121">J1</text>
+<text x="140" y="855" font-size="13" fill="#212121">cable telefónico de 4 hilos</text>
+<text x="470" y="855" font-size="13" fill="#212121">1 OUT_P · 2 GND · 3 OUT_R · 4 3V3, hacia la ESP32-S3</text>
+</svg>

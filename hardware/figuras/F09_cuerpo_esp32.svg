@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Figura 9</title>
+
+<rect x="0" y="0" width="1200" height="920" fill="#ffffff"/>
+<text x="30.0" y="50.0" font-size="24" fill="#212121" font-weight="bold">Figura 9 — Cuerpo: conexiones de la ESP32-S3-DevKitC-1</text>
+<text x="30.0" y="76.0" font-size="15" fill="#616161">Vista superior esquemática con los encabezados J1 y J3; solo se resaltan los pines usados</text>
+<line x1="30.0" y1="90.0" x2="1170.0" y2="90.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="886.0" x2="1170.0" y2="886.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="round"/>
+<text x="30.0" y="906.0" font-size="12" fill="#757575">Proyecto: sonda capacitiva de campo marginal · UNAL · Campos Electromagnéticos</text>
+<rect x="460.0" y="130.0" width="280.0" height="640.0" rx="8" fill="#37474f" stroke="#263238" stroke-width="2"/>
+<rect x="520.0" y="140.0" width="160.0" height="16.0" rx="0" fill="#eceff1" stroke="#90a4ae" stroke-width="1"/>
+<path d="M528,152 l8,-8 l8,8 l8,-8 l8,8 l8,-8 l8,8 l8,-8 l8,8 l8,-8 l8,8 l8,-8 l8,8 l8,-8 l8,8 l8,-8 l8,8 l8,-8 l8,8" stroke="#78909c" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="520.0" y="156.0" width="160.0" height="40.0" rx="2" fill="#b0bec5" stroke="#78909c" stroke-width="1.5"/>
+<text x="600.0" y="181.0" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">ESP32-S3-WROOM-1</text>
+<text x="600.0" y="470.0" font-size="13" fill="#eceff1" text-anchor="middle">ESP32-S3-</text>
+<text x="600.0" y="488.0" font-size="13" fill="#eceff1" text-anchor="middle">DevKitC-1</text>
+<text x="600.0" y="506.0" font-size="13" fill="#eceff1" text-anchor="middle">(N16R8)</text>
+<rect x="470.0" y="208.0" width="20.0" height="528.0" rx="0" fill="#212121" stroke="#000000" stroke-width="1"/>
+<rect x="710.0" y="208.0" width="20.0" height="528.0" rx="0" fill="#212121" stroke="#000000" stroke-width="1"/>
+<text x="480.0" y="205.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">J1</text>
+<text x="720.0" y="205.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">J3</text>
+<circle cx="480.0" cy="220.0" r="7" fill="#c62828" stroke="#ffffff" stroke-width="2"/>
+<text x="496.0" y="225.0" font-size="13" fill="#ffffff" font-weight="bold">1 · 3V3</text>
+<circle cx="720.0" cy="220.0" r="7" fill="#212121" stroke="#ffffff" stroke-width="2"/>
+<text x="704.0" y="225.0" font-size="13" fill="#ffffff" text-anchor="end" font-weight="bold">GND · 1</text>
+<circle cx="480.0" cy="244.0" r="7" fill="#c62828" stroke="#ffffff" stroke-width="2"/>
+<text x="496.0" y="249.0" font-size="13" fill="#ffffff" font-weight="bold">2 · 3V3</text>
+<circle cx="720.0" cy="244.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="249.0" font-size="13" fill="#90a4ae" text-anchor="end">2</text>
+<circle cx="480.0" cy="268.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="273.0" font-size="13" fill="#90a4ae">3</text>
+<circle cx="720.0" cy="268.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="273.0" font-size="13" fill="#90a4ae" text-anchor="end">3</text>
+<circle cx="480.0" cy="292.0" r="7" fill="#1565c0" stroke="#ffffff" stroke-width="2"/>
+<text x="496.0" y="297.0" font-size="13" fill="#ffffff" font-weight="bold">4 · GPIO4</text>
+<circle cx="720.0" cy="292.0" r="7" fill="#616161" stroke="#ffffff" stroke-width="2"/>
+<text x="704.0" y="297.0" font-size="13" fill="#ffffff" text-anchor="end" font-weight="bold">GPIO1 · 4</text>
+<circle cx="480.0" cy="316.0" r="7" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<text x="496.0" y="321.0" font-size="13" fill="#ffffff" font-weight="bold">5 · GPIO5</text>
+<circle cx="720.0" cy="316.0" r="7" fill="#616161" stroke="#ffffff" stroke-width="2"/>
+<text x="704.0" y="321.0" font-size="13" fill="#ffffff" text-anchor="end" font-weight="bold">GPIO2 · 5</text>
+<circle cx="480.0" cy="340.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="345.0" font-size="13" fill="#90a4ae">6</text>
+<circle cx="720.0" cy="340.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="345.0" font-size="13" fill="#90a4ae" text-anchor="end">6</text>
+<circle cx="480.0" cy="364.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="369.0" font-size="13" fill="#90a4ae">7</text>
+<circle cx="720.0" cy="364.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="369.0" font-size="13" fill="#90a4ae" text-anchor="end">7</text>
+<circle cx="480.0" cy="388.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="393.0" font-size="13" fill="#90a4ae">8</text>
+<circle cx="720.0" cy="388.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="393.0" font-size="13" fill="#90a4ae" text-anchor="end">8</text>
+<circle cx="480.0" cy="412.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="417.0" font-size="13" fill="#90a4ae">9</text>
+<circle cx="720.0" cy="412.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="417.0" font-size="13" fill="#90a4ae" text-anchor="end">9</text>
+<circle cx="480.0" cy="436.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="441.0" font-size="13" fill="#90a4ae">10</text>
+<circle cx="720.0" cy="436.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="441.0" font-size="13" fill="#90a4ae" text-anchor="end">10</text>
+<circle cx="480.0" cy="460.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="465.0" font-size="13" fill="#90a4ae">11</text>
+<circle cx="720.0" cy="460.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="465.0" font-size="13" fill="#90a4ae" text-anchor="end">11</text>
+<circle cx="480.0" cy="484.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="489.0" font-size="13" fill="#90a4ae">12</text>
+<circle cx="720.0" cy="484.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="489.0" font-size="13" fill="#90a4ae" text-anchor="end">12</text>
+<circle cx="480.0" cy="508.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="513.0" font-size="13" fill="#90a4ae">13</text>
+<circle cx="720.0" cy="508.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="513.0" font-size="13" fill="#90a4ae" text-anchor="end">13</text>
+<circle cx="480.0" cy="532.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="537.0" font-size="13" fill="#90a4ae">14</text>
+<circle cx="720.0" cy="532.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="537.0" font-size="13" fill="#90a4ae" text-anchor="end">14</text>
+<circle cx="480.0" cy="556.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="561.0" font-size="13" fill="#90a4ae">15</text>
+<circle cx="720.0" cy="556.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="561.0" font-size="13" fill="#90a4ae" text-anchor="end">15</text>
+<circle cx="480.0" cy="580.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="585.0" font-size="13" fill="#90a4ae">16</text>
+<circle cx="720.0" cy="580.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="585.0" font-size="13" fill="#90a4ae" text-anchor="end">16</text>
+<circle cx="480.0" cy="604.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="609.0" font-size="13" fill="#90a4ae">17</text>
+<circle cx="720.0" cy="604.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="609.0" font-size="13" fill="#90a4ae" text-anchor="end">17</text>
+<circle cx="480.0" cy="628.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="633.0" font-size="13" fill="#90a4ae">18</text>
+<circle cx="720.0" cy="628.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="633.0" font-size="13" fill="#90a4ae" text-anchor="end">18</text>
+<circle cx="480.0" cy="652.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="657.0" font-size="13" fill="#90a4ae">19</text>
+<circle cx="720.0" cy="652.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="657.0" font-size="13" fill="#90a4ae" text-anchor="end">19</text>
+<circle cx="480.0" cy="676.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="681.0" font-size="13" fill="#90a4ae">20</text>
+<circle cx="720.0" cy="676.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="681.0" font-size="13" fill="#90a4ae" text-anchor="end">20</text>
+<circle cx="480.0" cy="700.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="496.0" y="705.0" font-size="13" fill="#90a4ae">21</text>
+<circle cx="720.0" cy="700.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="705.0" font-size="13" fill="#90a4ae" text-anchor="end">21</text>
+<circle cx="480.0" cy="724.0" r="7" fill="#212121" stroke="#ffffff" stroke-width="2"/>
+<text x="496.0" y="729.0" font-size="13" fill="#ffffff" font-weight="bold">22 · GND</text>
+<circle cx="720.0" cy="724.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="704.0" y="729.0" font-size="13" fill="#90a4ae" text-anchor="end">22</text>
+<rect x="535.0" y="758.0" width="50.0" height="26.0" rx="4" fill="#cfd8dc" stroke="#607d8b" stroke-width="1.5"/>
+<rect x="547.0" y="768.0" width="26.0" height="8.0" rx="2" fill="#607d8b" stroke="none" stroke-width="0"/>
+<rect x="615.0" y="758.0" width="50.0" height="26.0" rx="4" fill="#cfd8dc" stroke="#607d8b" stroke-width="1.5"/>
+<rect x="627.0" y="768.0" width="26.0" height="8.0" rx="2" fill="#607d8b" stroke="none" stroke-width="0"/>
+<path d="M560,786 L560,800 L640,800 L640,786" stroke="#757575" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="600.0" y1="800.0" x2="600.0" y2="812.0" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+<text x="600.0" y="830.0" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">2 puertos USB: usar el rotulado «UART» en la serigrafía</text>
+<text x="600.0" y="848.0" font-size="13" fill="#212121" text-anchor="middle">→ computador (datos y alimentación) o power bank</text>
+<rect x="30.0" y="150.0" width="160.0" height="262.0" rx="8" fill="#fafafa" stroke="#9e9e9e" stroke-width="1.5"/>
+<text x="42.0" y="174.0" font-size="15" fill="#212121" font-weight="bold">Cable del</text>
+<text x="42.0" y="193.0" font-size="15" fill="#212121" font-weight="bold">cabezal</text>
+<text x="42.0" y="218.0" font-size="13" fill="#212121">4 hilos, Dupont</text>
+<text x="42.0" y="235.0" font-size="13" fill="#212121">hembra (Figura 6)</text>
+<text x="176.0" y="305.0" font-size="13" fill="#1565c0" text-anchor="end" font-weight="bold">OUT_P</text>
+<rect x="190.0" y="292.0" width="40.0" height="16.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="176.0" y="335.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">GND</text>
+<rect x="190.0" y="322.0" width="40.0" height="16.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="176.0" y="365.0" font-size="13" fill="#2e7d32" text-anchor="end" font-weight="bold">OUT_R</text>
+<rect x="190.0" y="352.0" width="40.0" height="16.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<text x="176.0" y="395.0" font-size="13" fill="#c62828" text-anchor="end" font-weight="bold">3V3</text>
+<rect x="190.0" y="382.0" width="40.0" height="16.0" rx="2" fill="#212121" stroke="#212121" stroke-width="1"/>
+<path d="M230,300 L400,300 L400,292 L473,292" stroke="#1565c0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,360 L410,360 L410,316 L473,316" stroke="#2e7d32" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,330 L300,330 L300,353 A7,7 0 0 1 300,367 L300,724 L473,724" stroke="#212121" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,390 L270,390 L270,367 A7,7 0 0 0 270,353 L270,337 A7,7 0 0 0 270,323 L270,307 A7,7 0 0 0 270,293 L270,244 L473,244" stroke="#c62828" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1170.0" y="142.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">LCD 2004A + PCF8574T (I2C 0x27, a 3V3)</text>
+<rect x="940.0" y="155.0" width="230.0" height="225.0" rx="6" fill="#1b5e20" stroke="#0d3b12" stroke-width="2"/>
+<rect x="955.0" y="190.0" width="200.0" height="110.0" rx="3" fill="#9ccc65" stroke="#33691e" stroke-width="1.5"/>
+<text x="965" y="212" font-size="14" font-family="DejaVu Sans Mono, monospace" fill="#1b3a0a">f 339.09 kHz</text>
+<text x="965" y="236" font-size="14" font-family="DejaVu Sans Mono, monospace" fill="#1b3a0a">NO CAL</text>
+<text x="965" y="260" font-size="14" font-family="DejaVu Sans Mono, monospace" fill="#1b3a0a">NO CAL</text>
+<text x="965" y="284" font-size="14" font-family="DejaVu Sans Mono, monospace" fill="#1b3a0a">NO CAL</text>
+<text x="1055.0" y="326.0" font-size="13" fill="#ffffff" text-anchor="middle">sin calibrar: fila 1 muestra</text>
+<text x="1055.0" y="343.0" font-size="13" fill="#ffffff" text-anchor="middle">la frecuencia (ejemplo)</text>
+<rect x="880.0" y="205.0" width="60.0" height="120.0" rx="3" fill="#1565c0" stroke="#0d47a1" stroke-width="1.5" fill-opacity="0.85"/>
+<circle cx="880.0" cy="230.0" r="4.5" fill="#ffd54f" stroke="#795548" stroke-width="1"/>
+<text x="890.0" y="235.0" font-size="13" fill="#ffffff" font-weight="bold">GND</text>
+<circle cx="880.0" cy="254.0" r="4.5" fill="#ffd54f" stroke="#795548" stroke-width="1"/>
+<text x="890.0" y="259.0" font-size="13" fill="#ffffff" font-weight="bold">VCC</text>
+<circle cx="880.0" cy="278.0" r="4.5" fill="#ffd54f" stroke="#795548" stroke-width="1"/>
+<text x="890.0" y="283.0" font-size="13" fill="#ffffff" font-weight="bold">SDA</text>
+<circle cx="880.0" cy="302.0" r="4.5" fill="#ffd54f" stroke="#795548" stroke-width="1"/>
+<text x="890.0" y="307.0" font-size="13" fill="#ffffff" font-weight="bold">SCL</text>
+<path d="M876,230 L850,230 L850,220 L727,220" stroke="#212121" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M876,254 L830,254 L830,227 A7,7 0 0 0 830,213 L830,114 L440,114 L440,220 L473,220" stroke="#c62828" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M876,278 L810,278 L810,292 L727,292" stroke="#616161" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M876,302 L790,302 L790,316 L727,316" stroke="#616161" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9,5"/>
+<text x="636.0" y="108.0" font-size="13" fill="#c62828" text-anchor="middle">VCC del LCD → 3V3 (J1 pin 1)</text>
+<rect x="30.0" y="440.0" width="250.0" height="285.0" rx="8" fill="#fff8e1" stroke="#ef6c00" stroke-width="2" stroke-dasharray="8,5"/>
+<text x="44.0" y="464.0" font-size="15" fill="#ef6c00" font-weight="bold">Solo prueba de banco</text>
+<text x="44.0" y="484.0" font-size="13" fill="#212121">(build -DOSC_SIM=ON)</text>
+<rect x="100.0" y="508.0" width="20.0" height="96.0" rx="0" fill="#212121" stroke="#000000" stroke-width="1"/>
+<circle cx="110.0" cy="520.0" r="6" fill="#1565c0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="160.0" y="525.0" font-size="13" fill="#212121">J1 pin 4 · GPIO4</text>
+<circle cx="110.0" cy="544.0" r="6" fill="#2e7d32" stroke="#ffffff" stroke-width="1.5"/>
+<text x="160.0" y="549.0" font-size="13" fill="#212121">J1 pin 5 · GPIO5</text>
+<circle cx="110.0" cy="568.0" r="6" fill="#616161" stroke="#ffffff" stroke-width="1.5"/>
+<text x="160.0" y="573.0" font-size="13" fill="#212121">J1 pin 6 · GPIO6</text>
+<circle cx="110.0" cy="592.0" r="6" fill="#616161" stroke="#ffffff" stroke-width="1.5"/>
+<text x="160.0" y="597.0" font-size="13" fill="#212121">J1 pin 7 · GPIO7</text>
+<path d="M104,568 C70,568 70,520 104,520" stroke="#1565c0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116,592 C150,592 150,544 116,544" stroke="#2e7d32" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.0" y="632.0" font-size="13" fill="#212121">Jumpers: J1 pin 6 → pin 4</text>
+<text x="44.0" y="650.0" font-size="13" fill="#212121">y J1 pin 7 → pin 5.</text>
+<text x="44.0" y="668.0" font-size="13" fill="#212121">No se usan en el montaje</text>
+<text x="44.0" y="686.0" font-size="13" fill="#212121">final: GPIO4 y GPIO5 van</text>
+<text x="44.0" y="704.0" font-size="13" fill="#212121">al cabezal.</text>
+<rect x="790.0" y="400.0" width="380.0" height="132.0" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="806.0" y="424.0" font-size="15" fill="#c62828" font-weight="bold">⚠ Máximo 3.3 V; nunca 5 V</text>
+<text x="806.0" y="448.0" font-size="13" fill="#212121">Cabezal y LCD van al pin 3V3. Con 5 V, las</text>
+<text x="806.0" y="467.0" font-size="13" fill="#212121">pull-ups del adaptador pondrían 5 V en</text>
+<text x="806.0" y="486.0" font-size="13" fill="#212121">GPIO1/GPIO2: el ESP32-S3 no los tolera.</text>
+<text x="806.0" y="505.0" font-size="13" fill="#212121">Desconectar el USB antes de mover cables.</text>
+<rect x="790.0" y="548.0" width="380.0" height="246.0" rx="8" fill="#ffffff" stroke="#9e9e9e" stroke-width="1"/>
+<text x="806.0" y="571.0" font-size="14" fill="#212121" font-weight="bold">Tabla de conexiones (montaje final)</text>
+<text x="806.0" y="594.0" font-size="13" fill="#616161" font-weight="bold">Señal</text>
+<text x="872.0" y="594.0" font-size="13" fill="#616161" font-weight="bold">Pin de la ESP32</text>
+<text x="1090.0" y="594.0" font-size="13" fill="#616161" font-weight="bold">Va a</text>
+<line x1="800.0" y1="600.0" x2="1160.0" y2="600.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="round"/>
+<text x="806.0" y="619.0" font-size="13" fill="#1565c0" font-weight="bold">OUT_P</text>
+<text x="872.0" y="619.0" font-size="13" fill="#212121">GPIO4 · J1 pin 4</text>
+<text x="1090.0" y="619.0" font-size="13" fill="#212121">cabezal</text>
+<text x="806.0" y="640.0" font-size="13" fill="#2e7d32" font-weight="bold">OUT_R</text>
+<text x="872.0" y="640.0" font-size="13" fill="#212121">GPIO5 · J1 pin 5</text>
+<text x="1090.0" y="640.0" font-size="13" fill="#212121">cabezal</text>
+<text x="806.0" y="661.0" font-size="13" fill="#c62828" font-weight="bold">3V3</text>
+<text x="872.0" y="661.0" font-size="13" fill="#212121">J1 pin 2 (o pin 1)</text>
+<text x="1090.0" y="661.0" font-size="13" fill="#212121">cabezal</text>
+<text x="806.0" y="682.0" font-size="13" fill="#212121" font-weight="bold">GND</text>
+<text x="872.0" y="682.0" font-size="13" fill="#212121">J1 pin 22 (o J3 pin 1)</text>
+<text x="1090.0" y="682.0" font-size="13" fill="#212121">cabezal</text>
+<text x="806.0" y="703.0" font-size="13" fill="#616161" font-weight="bold">SDA</text>
+<text x="872.0" y="703.0" font-size="13" fill="#212121">GPIO1 · J3 pin 4</text>
+<text x="1090.0" y="703.0" font-size="13" fill="#212121">LCD</text>
+<text x="806.0" y="724.0" font-size="13" fill="#616161" font-weight="bold">SCL</text>
+<text x="872.0" y="724.0" font-size="13" fill="#212121">GPIO2 · J3 pin 5</text>
+<text x="1090.0" y="724.0" font-size="13" fill="#212121">LCD</text>
+<text x="806.0" y="745.0" font-size="13" fill="#c62828" font-weight="bold">VCC</text>
+<text x="872.0" y="745.0" font-size="13" fill="#212121">3V3 · J1 pin 1 (o pin 2)</text>
+<text x="1090.0" y="745.0" font-size="13" fill="#212121">LCD</text>
+<text x="806.0" y="766.0" font-size="13" fill="#212121" font-weight="bold">GND</text>
+<text x="872.0" y="766.0" font-size="13" fill="#212121">J3 pin 1 (o J1 pin 22)</text>
+<text x="1090.0" y="766.0" font-size="13" fill="#212121">LCD</text>
+<circle cx="812.0" cy="783.0" r="6" fill="#1565c0" stroke="#ffffff" stroke-width="1.5" stroke-opacity="1"/>
+<text x="824.0" y="787.0" font-size="13" fill="#212121">pin usado</text>
+<circle cx="910.0" cy="783.0" r="3.5" fill="#9e9e9e" stroke="none" stroke-width="0"/>
+<text x="920.0" y="787.0" font-size="13" fill="#212121">pin libre</text>
+<line x1="990.0" y1="783.0" x2="1018.0" y2="783.0" stroke="#616161" stroke-width="3" stroke-linecap="round" stroke-dasharray="9,5"/>
+<text x="1024.0" y="787.0" font-size="13" fill="#212121">SCL (trazo)</text>
+<text x="30.0" y="870.0" font-size="13" fill="#616161">ASSUMPTION: vista esquemática (J1 a la izquierda, módulo arriba, pin 1 junto al módulo); guiarse siempre por la serigrafía de la placa.</text>
+</svg>

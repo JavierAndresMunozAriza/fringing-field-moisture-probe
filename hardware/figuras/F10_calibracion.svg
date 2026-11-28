@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="DejaVu Sans, Arial, sans-serif">
+<desc>Calibración del oscilador de la sonda con 1 a 4 capacitores de 22 pF en paralelo medidos con un LCR.</desc>
+<rect x="0" y="0" width="1200" height="900" fill="#ffffff"/>
+<text x="30" y="48" font-size="24" font-weight="bold" fill="#212121">Figura 10 — Calibración con capacitores de 22 pF en paralelo</text>
+<text x="30" y="72" font-size="15" fill="#616161">En el lugar de la sonda (pin 1 a GND) se ponen 1, 2, 3 y 4 capacitores de 22 pF; cada grupo se mide con el LCR</text>
+<text x="30" y="884" font-size="12" fill="#616161">Proyecto: sonda capacitiva de campo marginal · UNAL · Campos Electromagnéticos</text>
+<rect x="30" y="96" width="270" height="300" rx="8" fill="#fafafa" stroke="#cfd8dc" stroke-width="1.5"/>
+<circle cx="54" cy="122" r="13" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="54" y="127" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">1</text>
+<text x="76" y="127" font-size="15" font-weight="bold" fill="#212121">1 capacitor de 22 pF</text>
+<line x1="100" y1="170" x2="276" y2="170" stroke="#616161" stroke-width="3"/>
+<line x1="100" y1="260" x2="276" y2="260" stroke="#212121" stroke-width="3"/>
+<text x="44" y="167" font-size="13" font-weight="bold" fill="#616161">lado</text>
+<text x="44" y="182" font-size="13" font-weight="bold" fill="#616161">pin 1</text>
+<text x="44" y="257" font-size="13" font-weight="bold" fill="#212121">lado</text>
+<text x="44" y="272" font-size="13" font-weight="bold" fill="#212121">GND</text>
+<line x1="188.0" y1="170" x2="188.0" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="188.0" y1="220.0" x2="188.0" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="175.0" y1="210.0" x2="201.0" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="175.0" y1="220.0" x2="201.0" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="188.0" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="188.0" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="185.0" y="158" font-size="13" text-anchor="middle" fill="#616161">un solo capacitor</text>
+<rect x="100" y="292" width="130" height="56" rx="6" fill="#eceff1" stroke="#212121" stroke-width="2"/>
+<rect x="110" y="300" width="110" height="26" rx="2" fill="#c5e1a5" stroke="#212121" stroke-width="1.2"/>
+<text x="165" y="319" font-size="14" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" fill="#212121">C = ___ pF</text>
+<text x="165" y="342" font-size="12" text-anchor="middle" font-weight="bold" fill="#212121">medidor LCR</text>
+<path d="M230 310 C296 302 290 200 276 170" stroke="#c62828" stroke-width="2" fill="none"/>
+<path d="M230 332 C282 332 280 280 276 260" stroke="#212121" stroke-width="2" fill="none"/>
+<circle cx="276" cy="170" r="4" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="276" cy="260" r="4" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="165.0" y="372" font-size="14" text-anchor="middle" font-weight="bold" fill="#ef6c00">nominal 22 pF</text>
+<text x="165.0" y="389" font-size="13" text-anchor="middle" fill="#616161">(±5 %: 20.9 a 23.1 pF)</text>
+<rect x="320" y="96" width="270" height="300" rx="8" fill="#fafafa" stroke="#cfd8dc" stroke-width="1.5"/>
+<circle cx="344" cy="122" r="13" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="344" y="127" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">2</text>
+<text x="366" y="127" font-size="15" font-weight="bold" fill="#212121">2 capacitores de 22 pF</text>
+<line x1="390" y1="170" x2="566" y2="170" stroke="#616161" stroke-width="3"/>
+<line x1="390" y1="260" x2="566" y2="260" stroke="#212121" stroke-width="3"/>
+<text x="334" y="167" font-size="13" font-weight="bold" fill="#616161">lado</text>
+<text x="334" y="182" font-size="13" font-weight="bold" fill="#616161">pin 1</text>
+<text x="334" y="257" font-size="13" font-weight="bold" fill="#212121">lado</text>
+<text x="334" y="272" font-size="13" font-weight="bold" fill="#212121">GND</text>
+<line x1="448.6666666666667" y1="170" x2="448.6666666666667" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="448.6666666666667" y1="220.0" x2="448.6666666666667" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="435.6666666666667" y1="210.0" x2="461.6666666666667" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="435.6666666666667" y1="220.0" x2="461.6666666666667" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="448.6666666666667" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="448.6666666666667" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<line x1="507.3333333333333" y1="170" x2="507.3333333333333" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="507.3333333333333" y1="220.0" x2="507.3333333333333" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="494.3333333333333" y1="210.0" x2="520.3333333333333" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="494.3333333333333" y1="220.0" x2="520.3333333333333" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="507.3333333333333" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="507.3333333333333" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="475.0" y="158" font-size="13" text-anchor="middle" fill="#616161">en paralelo</text>
+<rect x="390" y="292" width="130" height="56" rx="6" fill="#eceff1" stroke="#212121" stroke-width="2"/>
+<rect x="400" y="300" width="110" height="26" rx="2" fill="#c5e1a5" stroke="#212121" stroke-width="1.2"/>
+<text x="455" y="319" font-size="14" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" fill="#212121">C = ___ pF</text>
+<text x="455" y="342" font-size="12" text-anchor="middle" font-weight="bold" fill="#212121">medidor LCR</text>
+<path d="M520 310 C586 302 580 200 566 170" stroke="#c62828" stroke-width="2" fill="none"/>
+<path d="M520 332 C572 332 570 280 566 260" stroke="#212121" stroke-width="2" fill="none"/>
+<circle cx="566" cy="170" r="4" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="566" cy="260" r="4" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="455.0" y="372" font-size="14" text-anchor="middle" font-weight="bold" fill="#ef6c00">nominal 44 pF</text>
+<text x="455.0" y="389" font-size="13" text-anchor="middle" fill="#616161">(±5 %: 41.8 a 46.2 pF)</text>
+<rect x="610" y="96" width="270" height="300" rx="8" fill="#fafafa" stroke="#cfd8dc" stroke-width="1.5"/>
+<circle cx="634" cy="122" r="13" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="634" y="127" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text>
+<text x="656" y="127" font-size="15" font-weight="bold" fill="#212121">3 capacitores de 22 pF</text>
+<line x1="680" y1="170" x2="856" y2="170" stroke="#616161" stroke-width="3"/>
+<line x1="680" y1="260" x2="856" y2="260" stroke="#212121" stroke-width="3"/>
+<text x="624" y="167" font-size="13" font-weight="bold" fill="#616161">lado</text>
+<text x="624" y="182" font-size="13" font-weight="bold" fill="#616161">pin 1</text>
+<text x="624" y="257" font-size="13" font-weight="bold" fill="#212121">lado</text>
+<text x="624" y="272" font-size="13" font-weight="bold" fill="#212121">GND</text>
+<line x1="724.0" y1="170" x2="724.0" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="724.0" y1="220.0" x2="724.0" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="711.0" y1="210.0" x2="737.0" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="711.0" y1="220.0" x2="737.0" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="724.0" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="724.0" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<line x1="768.0" y1="170" x2="768.0" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="768.0" y1="220.0" x2="768.0" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="755.0" y1="210.0" x2="781.0" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="755.0" y1="220.0" x2="781.0" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="768.0" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="768.0" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<line x1="812.0" y1="170" x2="812.0" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="812.0" y1="220.0" x2="812.0" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="799.0" y1="210.0" x2="825.0" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="799.0" y1="220.0" x2="825.0" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="812.0" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="812.0" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="765.0" y="158" font-size="13" text-anchor="middle" fill="#616161">en paralelo</text>
+<rect x="680" y="292" width="130" height="56" rx="6" fill="#eceff1" stroke="#212121" stroke-width="2"/>
+<rect x="690" y="300" width="110" height="26" rx="2" fill="#c5e1a5" stroke="#212121" stroke-width="1.2"/>
+<text x="745" y="319" font-size="14" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" fill="#212121">C = ___ pF</text>
+<text x="745" y="342" font-size="12" text-anchor="middle" font-weight="bold" fill="#212121">medidor LCR</text>
+<path d="M810 310 C876 302 870 200 856 170" stroke="#c62828" stroke-width="2" fill="none"/>
+<path d="M810 332 C862 332 860 280 856 260" stroke="#212121" stroke-width="2" fill="none"/>
+<circle cx="856" cy="170" r="4" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="856" cy="260" r="4" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="745.0" y="372" font-size="14" text-anchor="middle" font-weight="bold" fill="#ef6c00">nominal 66 pF</text>
+<text x="745.0" y="389" font-size="13" text-anchor="middle" fill="#616161">(±5 %: 62.7 a 69.3 pF)</text>
+<rect x="900" y="96" width="270" height="300" rx="8" fill="#fafafa" stroke="#cfd8dc" stroke-width="1.5"/>
+<circle cx="924" cy="122" r="13" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="924" y="127" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">4</text>
+<text x="946" y="127" font-size="15" font-weight="bold" fill="#212121">4 capacitores de 22 pF</text>
+<line x1="970" y1="170" x2="1146" y2="170" stroke="#616161" stroke-width="3"/>
+<line x1="970" y1="260" x2="1146" y2="260" stroke="#212121" stroke-width="3"/>
+<text x="914" y="167" font-size="13" font-weight="bold" fill="#616161">lado</text>
+<text x="914" y="182" font-size="13" font-weight="bold" fill="#616161">pin 1</text>
+<text x="914" y="257" font-size="13" font-weight="bold" fill="#212121">lado</text>
+<text x="914" y="272" font-size="13" font-weight="bold" fill="#212121">GND</text>
+<line x1="1005.2" y1="170" x2="1005.2" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="1005.2" y1="220.0" x2="1005.2" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="992.2" y1="210.0" x2="1018.2" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="992.2" y1="220.0" x2="1018.2" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="1005.2" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="1005.2" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<line x1="1040.4" y1="170" x2="1040.4" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="1040.4" y1="220.0" x2="1040.4" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="1027.4" y1="210.0" x2="1053.4" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="1027.4" y1="220.0" x2="1053.4" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="1040.4" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="1040.4" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<line x1="1075.6" y1="170" x2="1075.6" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="1075.6" y1="220.0" x2="1075.6" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="1062.6" y1="210.0" x2="1088.6" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="1062.6" y1="220.0" x2="1088.6" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="1075.6" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="1075.6" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<line x1="1110.8" y1="170" x2="1110.8" y2="210.0" stroke="#616161" stroke-width="3"/>
+<line x1="1110.8" y1="220.0" x2="1110.8" y2="260" stroke="#212121" stroke-width="3"/>
+<line x1="1097.8" y1="210.0" x2="1123.8" y2="210.0" stroke="#212121" stroke-width="3"/>
+<line x1="1097.8" y1="220.0" x2="1123.8" y2="220.0" stroke="#212121" stroke-width="3"/>
+<circle cx="1110.8" cy="170" r="4.5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="1110.8" cy="260" r="4.5" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="1055.0" y="158" font-size="13" text-anchor="middle" fill="#616161">en paralelo</text>
+<rect x="970" y="292" width="130" height="56" rx="6" fill="#eceff1" stroke="#212121" stroke-width="2"/>
+<rect x="980" y="300" width="110" height="26" rx="2" fill="#c5e1a5" stroke="#212121" stroke-width="1.2"/>
+<text x="1035" y="319" font-size="14" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" fill="#212121">C = ___ pF</text>
+<text x="1035" y="342" font-size="12" text-anchor="middle" font-weight="bold" fill="#212121">medidor LCR</text>
+<path d="M1100 310 C1166 302 1160 200 1146 170" stroke="#c62828" stroke-width="2" fill="none"/>
+<path d="M1100 332 C1152 332 1150 280 1146 260" stroke="#212121" stroke-width="2" fill="none"/>
+<circle cx="1146" cy="170" r="4" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="1146" cy="260" r="4" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="1035.0" y="372" font-size="14" text-anchor="middle" font-weight="bold" fill="#ef6c00">nominal 88 pF</text>
+<text x="1035.0" y="389" font-size="13" text-anchor="middle" fill="#616161">(±5 %: 83.6 a 92.4 pF)</text>
+<rect x="30" y="420" width="520" height="196" rx="8" fill="#ffffff" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="46" y="446" font-size="15" font-weight="bold" fill="#212121">Dónde se conecta el grupo</text>
+<polygon points="330,486 330,538 382,512" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<circle cx="387" cy="512" r="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M332 517 H351 V507 H364 M342 517 V507 H351" stroke="#212121" stroke-width="1.5" fill="none"/>
+<text x="334" y="558" font-size="13" font-weight="bold" fill="#212121">U1A (74HC14)</text>
+<line x1="240" y1="512" x2="330" y2="512" stroke="#616161" stroke-width="3"/>
+<line x1="392" y1="512" x2="450" y2="512" stroke="#616161" stroke-width="3"/>
+<text x="318" y="504" font-size="13" text-anchor="middle" font-weight="bold" fill="#616161">1</text>
+<text x="406" y="504" font-size="13" text-anchor="middle" font-weight="bold" fill="#616161">2</text>
+<text x="462" y="517" font-size="13" fill="#616161">→ pin 5</text>
+<line x1="240" y1="512" x2="240" y2="466" stroke="#616161" stroke-width="3"/>
+<line x1="240" y1="466" x2="328" y2="466" stroke="#616161" stroke-width="3"/>
+<rect x="328" y="458" width="56" height="16" rx="0" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<line x1="384" y1="466" x2="430" y2="466" stroke="#616161" stroke-width="3"/>
+<line x1="430" y1="466" x2="430" y2="512" stroke="#616161" stroke-width="3"/>
+<circle cx="430" cy="512" r="5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<circle cx="240" cy="512" r="5" fill="#616161" stroke="#616161" stroke-width="1.5"/>
+<text x="356" y="453" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">R1 (R_sonda)</text>
+<line x1="240" y1="512" x2="240" y2="530" stroke="#616161" stroke-width="3"/>
+<rect x="178" y="530" width="124" height="40" rx="4" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/>
+<text x="240" y="546" font-size="13" text-anchor="middle" font-weight="bold" fill="#bf360c">grupo del paso</text>
+<text x="240" y="562" font-size="13" text-anchor="middle" font-weight="bold" fill="#bf360c">1, 2, 3 o 4</text>
+<line x1="240" y1="570" x2="240" y2="578" stroke="#212121" stroke-width="3"/>
+<line x1="240" y1="578" x2="240" y2="588" stroke="#212121" stroke-width="3"/>
+<line x1="228" y1="588" x2="252" y2="588" stroke="#212121" stroke-width="2.5"/>
+<line x1="232" y1="593" x2="248" y2="593" stroke="#212121" stroke-width="2.5"/>
+<line x1="236" y1="598" x2="244" y2="598" stroke="#212121" stroke-width="2.5"/>
+<text x="372" y="584" font-size="13" fill="#616161">va en el lugar de E1/E2</text>
+<text x="372" y="601" font-size="13" fill="#616161">(sonda): pin 1 a GND</text>
+<rect x="570" y="420" width="600" height="196" rx="8" fill="#ffffff" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="586" y="446" font-size="15" font-weight="bold" fill="#212121">Procedimiento para cada paso</text>
+<circle cx="598" cy="471" r="10" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="598" y="476" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">a</text>
+<text x="616" y="476" font-size="13" fill="#212121">Unir los capacitores en paralelo y medir el grupo</text>
+<text x="616" y="493" font-size="13" fill="#212121">con el LCR (sin conectarlo al circuito). Anotar C.</text>
+<circle cx="598" cy="514" r="10" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="598" y="519" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">b</text>
+<text x="616" y="519" font-size="13" fill="#212121">Poner el grupo entre el pin 1 y GND y alimentar.</text>
+<circle cx="598" cy="540" r="10" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="598" y="545" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">c</text>
+<text x="616" y="545" font-size="13" fill="#212121">Capturar las líneas CSV del serial en un archivo</text>
+<text x="616" y="562" font-size="13" fill="#212121">(cap22.txt, cap44.txt, …) y leer f en el LCD.</text>
+<circle cx="598" cy="583" r="10" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="598" y="588" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">d</text>
+<text x="616" y="588" font-size="13" fill="#212121">Con los 4 puntos, ajustar T = pendiente · C + offset:</text>
+<text x="616" y="614" font-size="13" font-family="DejaVu Sans Mono, monospace" fill="#1565c0">calibration_fit.py --points &lt;C_LCR&gt;:cap22.txt …</text>
+<text x="30" y="642" font-size="15" font-weight="bold" fill="#212121">Tabla para anotar (una fila por paso)</text>
+<rect x="30" y="650" width="1140" height="30" rx="0" fill="#eceff1" stroke="#90a4ae" stroke-width="1.2"/>
+<text x="38" y="670" font-size="13" font-weight="bold" fill="#212121">Paso</text>
+<text x="108" y="670" font-size="13" font-weight="bold" fill="#212121">Capacitores</text>
+<text x="258" y="670" font-size="13" font-weight="bold" fill="#212121">C nominal (pF)</text>
+<text x="388" y="670" font-size="13" font-weight="bold" fill="#212121">C medida con LCR (pF)</text>
+<text x="588" y="670" font-size="13" font-weight="bold" fill="#212121">probe_period_ns (serial CSV)</text>
+<text x="818" y="670" font-size="13" font-weight="bold" fill="#212121">f en el LCD (kHz)</text>
+<text x="978" y="670" font-size="13" font-weight="bold" fill="#212121">Archivo de captura</text>
+<rect x="30" y="680" width="1140" height="30" rx="0" fill="#ffffff" stroke="#90a4ae" stroke-width="1.2"/>
+<text x="38" y="700" font-size="13" font-weight="bold" fill="#212121">1</text>
+<text x="108" y="700" font-size="13" fill="#212121">1 × 22 pF</text>
+<text x="258" y="700" font-size="13" fill="#212121">22</text>
+<text x="978" y="700" font-size="13" fill="#212121">cap22.txt</text>
+<rect x="30" y="710" width="1140" height="30" rx="0" fill="#ffffff" stroke="#90a4ae" stroke-width="1.2"/>
+<text x="38" y="730" font-size="13" font-weight="bold" fill="#212121">2</text>
+<text x="108" y="730" font-size="13" fill="#212121">2 × 22 pF</text>
+<text x="258" y="730" font-size="13" fill="#212121">44</text>
+<text x="978" y="730" font-size="13" fill="#212121">cap44.txt</text>
+<rect x="30" y="740" width="1140" height="30" rx="0" fill="#ffffff" stroke="#90a4ae" stroke-width="1.2"/>
+<text x="38" y="760" font-size="13" font-weight="bold" fill="#212121">3</text>
+<text x="108" y="760" font-size="13" fill="#212121">3 × 22 pF</text>
+<text x="258" y="760" font-size="13" fill="#212121">66</text>
+<text x="978" y="760" font-size="13" fill="#212121">cap66.txt</text>
+<rect x="30" y="770" width="1140" height="30" rx="0" fill="#ffffff" stroke="#90a4ae" stroke-width="1.2"/>
+<text x="38" y="790" font-size="13" font-weight="bold" fill="#212121">4</text>
+<text x="108" y="790" font-size="13" fill="#212121">4 × 22 pF</text>
+<text x="258" y="790" font-size="13" fill="#212121">88</text>
+<text x="978" y="790" font-size="13" fill="#212121">cap88.txt</text>
+<line x1="100" y1="650" x2="100" y2="800" stroke="#90a4ae" stroke-width="1.2"/>
+<line x1="250" y1="650" x2="250" y2="800" stroke="#90a4ae" stroke-width="1.2"/>
+<line x1="380" y1="650" x2="380" y2="800" stroke="#90a4ae" stroke-width="1.2"/>
+<line x1="580" y1="650" x2="580" y2="800" stroke="#90a4ae" stroke-width="1.2"/>
+<line x1="810" y1="650" x2="810" y2="800" stroke="#90a4ae" stroke-width="1.2"/>
+<line x1="970" y1="650" x2="970" y2="800" stroke="#90a4ae" stroke-width="1.2"/>
+<rect x="30" y="810" width="1140" height="54" rx="6" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/>
+<text x="46" y="832" font-size="14" font-weight="bold" fill="#bf360c">⚠ La tolerancia nominal es ±5 %: cada capacitor de 22 pF puede estar entre 20.9 y 23.1 pF.</text>
+<text x="46" y="852" font-size="13" fill="#212121">Por eso en el ajuste se usa la C medida con el LCR (columna 4), nunca el valor nominal.</text>
+</svg>
