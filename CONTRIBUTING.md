@@ -26,3 +26,9 @@ The pre-commit hook runs `gga run` and reviews staged `*.c`, `*.h`, `*.cpp`, `*.
 - Moisture values are never produced without a calibration source.
 - Measurement data in `data/` is raw and append-only: never overwrite; record sample type, date and conditions.
 - Never edit `Entrega_1_Campos.pdf`, and never edit CAD or EDA binaries by hand; record hardware changes in `hardware/BOM.md` or `hardware/pinout.md`.
+
+## Secrets and personal data
+
+- Never commit credentials, API keys, tokens, `.env` files or identity numbers. `.gitignore` blocks the usual files; GitHub secret scanning and push protection are enabled on the repository.
+- Names of the authors are public on purpose. Identity numbers, grades and private correspondence are not: keep them in git-ignored files (`personal/`, `*_privado.*`).
+

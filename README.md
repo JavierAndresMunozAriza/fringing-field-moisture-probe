@@ -4,6 +4,14 @@ Portable, non-destructive **fringing-field capacitive probe** that estimates moi
 
 > **Status: prototype in progress.** The measurement chain, models and display firmware exist and are tested on a host; the probe oscillator is not built yet and **nothing is calibrated**. The firmware refuses to output a moisture value without a calibration source.
 
+## Authors
+
+Electronic Engineering students, Universidad Nacional de Colombia, course Electromagnetic Fields (Campos Electromagnéticos):
+
+- Mateo Alexander Cárdenas Cuesta
+- Javier Andrés Muñoz Ariza
+- Juan Esteban García Reza
+
 ## How it works
 
 Moisture is not measured directly. The chain is:
@@ -41,7 +49,7 @@ The preliminary model (Eq. 4 of Delivery 1) gives 0.586 pF per unit eps_r for th
 | [`cad/`](cad/README.md) | Enclosure and probe CAD (not started) |
 | [`data/`](data) | Raw measurements, append-only |
 | [`odd/tasks/`](odd/tasks) | Feature logbooks |
-| `Entrega_1_Campos.pdf` | Delivery 1: the source of truth for the design |
+| `Entrega_1_Campos.pdf` | Delivery 1, the source of truth for the design. Kept local and git-ignored because it lists identity numbers; the final report will be published here |
 
 ## Quick start
 

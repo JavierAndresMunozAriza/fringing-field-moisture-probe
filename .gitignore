@@ -22,3 +22,30 @@ __pycache__/
 # Local tool state
 .atl/
 .claude/settings.local.json
+
+# Secrets and credentials: never commit these (keep a .env.example without values if needed)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+secrets/
+credentials*.json
+service-account*.json
+.npmrc
+.netrc
+.aws/
+
+# Personal documents (identity numbers, grades, private correspondence)
+# Entrega_1_Campos.pdf lists identity numbers: it stays local. The final report is
+# published on purpose, with its grading note, by adding an explicit exception here.
+Entrega_1_Campos.pdf
+personal/
+**/personal/
+*_privado.*
+

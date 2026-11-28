@@ -70,7 +70,7 @@ PREFER:
 ## Repository conventions
 
 - Git repo on branch `main`. Conventional commits; commit only when the user asks.
-- Keep source documents (PDF) untouched; never edit or overwrite `Entrega_1_Campos.pdf`.
+- Keep source documents (PDF) untouched; never edit or overwrite `Entrega_1_Campos.pdf`. It is git-ignored on purpose (it lists identity numbers): keep it local, never `git add -f` it.
 - `*:Zone.Identifier` files (Windows download metadata) are gitignored; do not read or delete them without being asked.
 - Folder layout: `docs/` (`investigacion/` research notes, `calculos/` Python models and tests), `cad/` (3D models), `hardware/` (schematics, BOM), `firmware/` (ESP32 code), `data/` (measurements), `odd/tasks/` (feature task logbooks). Ask before adding other top-level folders.
 - Python models run with `python3 -I -m unittest discover -s docs/calculos`.
