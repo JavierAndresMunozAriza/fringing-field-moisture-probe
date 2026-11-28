@@ -208,7 +208,7 @@
 <rect x="749.3" y="444.0" width="22.0" height="12.0" rx="0" fill="url(#hatch)" stroke="#c62828" stroke-width="1"/>
 <text x="777.3" y="455.0" font-size="13" fill="#212121">zona prohibida</text>
 <line x1="889.6" y1="450.0" x2="911.6" y2="450.0" stroke="#455a64" stroke-width="2" stroke-linecap="round" stroke-dasharray="7,5"/>
-<text x="917.6" y="455.0" font-size="13" fill="#212121">pared del recipiente</text>
+<text x="917.6" y="455.0" font-size="13" fill="#212121">pared del marco (sin fondo)</text>
 <line x1="30.0" y1="470.0" x2="1170.0" y2="470.0" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
 <text x="30.0" y="494.0" font-size="15" fill="#212121" font-weight="bold">(b) Vista superior del cabezal (no a escala)</text>
 <rect x="60.0" y="505.0" width="790.0" height="345.0" rx="4" fill="#e3f2fd" stroke="#64b5f6" stroke-width="2"/>
@@ -225,7 +225,7 @@
 <text x="325.0" y="791.0" font-size="13" fill="#212121" text-anchor="middle">tiras 100 × 10 mm · separación 5 mm</text>
 <text x="100.0" y="553.0" font-size="13" fill="#212121">baquelita FR-2 (cobre hacia arriba)</text>
 <line x1="150.0" y1="557.0" x2="150.0" y2="575.0" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
-<text x="370.0" y="553.0" font-size="13" fill="#212121">recipiente de muestra</text>
+<text x="370.0" y="553.0" font-size="13" fill="#212121">marco de muestra SIN fondo</text>
 <line x1="440.0" y1="557.0" x2="440.0" y2="585.0" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
 <rect x="600.0" y="540.0" width="200.0" height="280.0" rx="3" fill="#eadfbd" stroke="#8d6e63" stroke-width="1.5"/>
 <rect x="600.0" y="540.0" width="200.0" height="280.0" rx="3" fill="url(#holes)" stroke="none" stroke-width="0"/>
@@ -278,5 +278,5 @@
 <text x="922.0" y="806.0" font-size="13" fill="#c62828">componentes encima ni debajo</text>
 <text x="922.0" y="823.0" font-size="13" fill="#c62828">de los electrodos</text>
 <line x1="892.0" y1="844.0" x2="914.0" y2="844.0" stroke="#455a64" stroke-width="2" stroke-linecap="round" stroke-dasharray="7,5"/>
-<text x="922.0" y="848.0" font-size="13" fill="#212121">contorno del recipiente</text>
+<text x="922.0" y="848.0" font-size="13" fill="#212121">contorno del marco (140 × 65 mm)</text>
 </svg>

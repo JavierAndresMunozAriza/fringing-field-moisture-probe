@@ -768,11 +768,35 @@ Los cables se sueldan **antes** de barnizar porque el barniz impide soldar.
 
 ---
 
+### 8.6 El marco de la muestra (recipiente sin fondo)
+
+La muestra de café **no va dentro de un recipiente con fondo**: va **directamente sobre el barniz de los electrodos**, dentro de un **marco sin fondo** que se apoya sobre la sonda (es lo que muestra la Figura 8).
+
+**Por qué sin fondo.** Un fondo de plástico quedaría entre los electrodos y el café. Sería un dieléctrico extra cuyo espesor puede cambiar de un recipiente a otro, y reduciría la sensibilidad. Sin fondo, el campo entra directo al café. Es una recomendación de diseño, no está medida.
+
+**Medidas.**
+- Interior mínimo **140 × 65 mm** y **30 mm de alto**: las tiras miden 100 × 25 mm (10 + 5 + 10) y se deja un margen de **20 mm** por cada lado para que el campo no toque las paredes (de `cad/README.md`).
+- Material **no metálico**, pared rígida y lisa por dentro.
+- Un marco **redondo** también sirve, pero con el mismo margen necesitaría unos **143 mm de diámetro** (≈ 160 cm² contra 91 cm²): casi el doble de café, sin ventaja.
+- La capa de café debe llenar **al menos 25 a 30 mm** (cifra del repo, sin verificar).
+
+**Cómo conseguirlo (sugerencias).** Un recipiente plástico rectangular de esas medidas con el **fondo cortado**, o un marco hecho en el **taller de acrílico**.
+
+**Cómo se usa.**
+1. Apoye el marco sobre la baquelita barnizada, **centrado** sobre las dos tiras.
+2. Ponga un **sello suave y no conductor** (cinta o goma delgada) entre el marco y la baquelita. Los granos enteros no se cuelan por una rendija, pero el café molido sí.
+3. Llene hasta la **marca de nivel** y enrase con una regla. Mismo golpeteo y mismo procedimiento en todas las muestras (ver [../docs/plan_de_medicion.md](../docs/plan_de_medicion.md)).
+4. La **placa del oscilador va fuera del marco**, al lado: nada de cobre ni de componentes dentro de la zona del café.
+
+⚠ **El barniz roza con los granos y se desgasta.** Revíselo de vez en cuando. Si lo retoca, cambia la capacitancia: tendrá que **recalibrar**.
+
+**Madera.** No lleva marco: la tabla se apoya plana sobre el barniz, con un peso encima para que no queden huecos de aire entre la tabla y los electrodos.
+
 ## 9. FASE 4: el cabezal soldado en la placa universal
 
 **Objetivo:** pasar el oscilador de la protoboard a la placa universal, soldado y pegado a los electrodos, porque los contactos de la protoboard añaden picofaradios parásitos y variables, del mismo orden que lo que se quiere medir.
 
-**Criterio para pasar:** repetir las pruebas de las Fases 1 y 2 con la placa soldada; medir el aire y el recipiente vacío.
+**Criterio para pasar:** repetir las pruebas de las Fases 1 y 2 con la placa soldada; medir el aire y el marco vacío.
 
 ![Figura 5: montaje en la placa universal 5 × 7 cm](figuras/F05_perfboard.svg)
 
@@ -907,7 +931,7 @@ Requiere el cable terminado (sección 10) y conectado a la ESP32 (10.5).
 
 ✅ La capacitancia que muestra la fila 2 es del orden de la medida con el LCR en 8.4 ("aire, con barniz"). Estimación: no será idéntica (cables y parásitas distintas).
 
-4. Ponga el recipiente de muestra **vacío** sobre la sonda y capture otra vez. Anote la diferencia.
+4. Apoye el **marco de muestra** (vacío, sin café; ver 8.6) sobre la sonda y capture otra vez. Anote la diferencia.
 
 ---
 
@@ -1013,7 +1037,7 @@ Haga cada prueba en orden y marque.
 - [ ] **Referencia:** ✅ f_ref = 10⁹ / `ref_period_ns` estable y por debajo de 1.5 MHz.
 - [ ] **Respuesta:** ✅ al acercar la mano a los electrodos (sin tocarlos), la frecuencia de la sonda **baja**; al alejarla, vuelve.
 - [ ] **Cable:** ✅ al mover el cable con la mano, la lectura apenas cambia (anote cuánto).
-- [ ] **Aire y recipiente vacío:** capturas guardadas en `data/` con su `metadatos.md`.
+- [ ] **Aire y marco vacío:** capturas guardadas en `data/` con su `metadatos.md`.
 
 ---
 
@@ -1079,7 +1103,7 @@ Imprima esta lista y márquela.
 - [ ] Tabla 9.5 completa sin errores
 - [ ] Cable: orden OUT_P · GND · OUT_R · 3V3, rotulado, termoencogible puesto
 - [ ] Repetición de las Fases 1 y 2 con la placa: dispersión ______ %; pendiente ______ ns/pF; offset ______ ns
-- [ ] Electrodos conectados; aire ______ kHz / ______ pF; recipiente vacío ______ kHz / ______ pF
+- [ ] Electrodos conectados; aire ______ kHz / ______ pF; marco vacío ______ kHz / ______ pF
 
 **Final**
 
